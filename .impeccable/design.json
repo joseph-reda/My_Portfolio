@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "title": "Design System: Joseph Reda Rizk Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "redline": { "role": "primary", "displayName": "Redline", "canonical": "#b32914", "tonalRamp": ["#3d0e06", "#5e1609", "#82200d", "#b32914", "#d4513a", "#e8806c", "#f4b3a6", "#fbe0da"] },
+      "redline-dark": { "role": "primary", "displayName": "Redline (dark)", "canonical": "#ff6a4d", "tonalRamp": ["#4a1408", "#7a2512", "#b03a22", "#e0513a", "#ff6a4d", "#ff9580", "#ffbcae", "#ffe1da"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#101418", "tonalRamp": ["#101418", "#1f272d", "#3b464d", "#5a666d", "#7e898f", "#a3acb1", "#c8cfd2", "#e6eaec"] },
+      "ink-2": { "role": "neutral", "displayName": "Ink 2", "canonical": "#3b464d", "tonalRamp": ["#101418", "#242d33", "#3b464d", "#56626a", "#768189", "#99a3a9", "#bfc6ca", "#e1e5e7"] },
+      "sheet": { "role": "neutral", "displayName": "Bond Sheet", "canonical": "#f4f6f4", "tonalRamp": ["#9aa09b", "#b4bab5", "#c9cec9", "#dadeda", "#e6eae6", "#eef1ee", "#f4f6f4", "#fafbfa"] },
+      "desk": { "role": "neutral", "displayName": "Desk", "canonical": "#dfe3e1", "tonalRamp": ["#7f8683", "#9aa19e", "#b0b6b3", "#c4c9c7", "#dfe3e1", "#e8ebea", "#f0f2f1", "#f8f9f8"] },
+      "ink-dark": { "role": "neutral", "displayName": "Ink (dark)", "canonical": "#e6ebee", "tonalRamp": ["#0f1317", "#2a3238", "#4a545b", "#6c777e", "#8f9aa1", "#a3aeb5", "#c8d0d5", "#e6ebee"] },
+      "sheet-dark": { "role": "neutral", "displayName": "Model Space Sheet", "canonical": "#0f1317", "tonalRamp": ["#090b0d", "#0c0f12", "#0f1317", "#161b20", "#1e252b", "#2a323a", "#3a444d", "#4d5963"] },
+      "desk-dark": { "role": "neutral", "displayName": "Model Space Desk", "canonical": "#090b0d", "tonalRamp": ["#050607", "#090b0d", "#0e1114", "#14181c", "#1b2025", "#242b31", "#2f373e", "#3c464e"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Cover Name", "purpose": "The name on the cover sheet only." },
+      "headline": { "displayName": "Sheet Heading", "purpose": "Project names and table sheet headings." },
+      "title": { "displayName": "Title Block Name", "purpose": "Title block project name and rail name." },
+      "body": { "displayName": "Body", "purpose": "Summaries and intros at 60 to 62ch." },
+      "label": { "displayName": "Drawing Label", "purpose": "Title block captions, table heads, buttons, nav." },
+      "mono": { "displayName": "Stamped Number", "purpose": "Sheet numbers, revision numbers, codes only." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Rail tick, arrow nudge, image zoom (280 to 700ms)." },
+      { "name": "state", "value": "200ms", "purpose": "Button, tab, row and outline colour transitions." },
+      { "name": "cloud-draw", "value": "1100ms var(--ease-out) 300ms", "purpose": "Revision cloud stroke draws once when a sheet enters view; static under reduced motion." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single redline action per block (Contact).",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Contact</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .85rem;text-decoration:none;color:var(--ink,#101418);background:transparent;border:1px solid var(--ink,#101418);cursor:pointer;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:1rem;line-height:1.1;transition:background-color 200ms,color 200ms}.ds-btn:hover{background:var(--ink,#101418);color:var(--sheet,#f4f6f4)}.ds-btn:focus-visible{outline:2px solid var(--redline,#b32914);outline-offset:2px}.ds-btn-primary{background:var(--redline,#b32914);border-color:var(--redline,#b32914);color:var(--on-red,#fff)}.ds-btn-primary:hover{background:var(--ink,#101418);border-color:var(--ink,#101418);color:var(--sheet,#f4f6f4)}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Outlined ink button for CV and GitHub.",
+      "html": "<a class=\"ds-btn\" href=\"#\">CV</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .85rem;text-decoration:none;color:var(--ink,#101418);background:transparent;border:1px solid var(--ink,#101418);cursor:pointer;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:1rem;line-height:1.1;transition:background-color 200ms,color 200ms}.ds-btn:hover{background:var(--ink,#101418);color:var(--sheet,#f4f6f4)}.ds-btn:focus-visible{outline:2px solid var(--redline,#b32914);outline-offset:2px}"
+    },
+    {
+      "name": "Datum Rail Link",
+      "kind": "nav",
+      "refersTo": "sheet index",
+      "description": "Sheet index entry with mono number; current sheet carries a redline tick.",
+      "html": "<ul class=\"ds-rail\"><li><a class=\"ds-rail-link\" href=\"#\"><i class=\"ds-num\">00</i> Cover</a></li><li><a class=\"ds-rail-link\" aria-current=\"location\" href=\"#\"><i class=\"ds-num\">01</i> ContechDC</a></li></ul>",
+      "css": ".ds-rail{list-style:none;margin:0;padding:0;width:15rem;background:var(--desk,#dfe3e1)}.ds-rail-link{position:relative;display:flex;gap:.85rem;align-items:baseline;padding:.42rem 1.9rem .42rem 0;text-decoration:none;color:var(--ink-2,#3b464d);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.05em;font-size:1.02rem}.ds-num{font-family:'Red Hat Mono',ui-monospace,monospace;font-style:normal;font-size:.78rem;letter-spacing:0}.ds-rail-link::after{content:'';position:absolute;right:0;top:50%;width:.5rem;height:1px;background:var(--ink,#101418);transition:width 280ms}.ds-rail-link:hover{color:var(--ink,#101418)}.ds-rail-link:hover::after{width:1rem}.ds-rail-link[aria-current=location]{color:var(--ink,#101418)}.ds-rail-link[aria-current=location] .ds-num{color:var(--redline,#b32914)}.ds-rail-link[aria-current=location]::after{width:1.5rem;height:2px;background:var(--redline,#b32914)}.ds-rail-link:focus-visible{outline:2px solid var(--redline,#b32914);outline-offset:2px}"
+    },
+    {
+      "name": "Title Block",
+      "kind": "custom",
+      "refersTo": "sheet",
+      "description": "Ruled foot-of-sheet cells: project, scale, rev, status, sheet.",
+      "html": "<div class=\"ds-tb\"><div class=\"ds-tb-cell ds-tb-wide\"><span class=\"ds-tb-label\">Project</span><span class=\"ds-tb-title\">Portfolio</span></div><div class=\"ds-tb-cell\"><span class=\"ds-tb-label\">Status</span><span>Open to work</span></div><div class=\"ds-tb-cell\"><span class=\"ds-tb-label\">Sheet</span><span class=\"ds-num\">00/08</span></div></div>",
+      "css": ".ds-tb{display:grid;grid-template-columns:2fr 1fr 1fr;border:1px solid var(--ink,#101418);background:var(--sheet,#f4f6f4);color:var(--ink,#101418)}.ds-tb-cell{padding:.5rem .75rem .6rem;border-left:1px solid var(--ink,#101418)}.ds-tb-wide{border-left:0}.ds-tb-label{display:block;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:.75rem;color:var(--ink-2,#3b464d)}.ds-tb-title{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1.55rem;line-height:1;letter-spacing:.02em}.ds-num{font-family:'Red Hat Mono',ui-monospace,monospace;font-style:normal;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Revision Marker",
+      "kind": "custom",
+      "refersTo": "revision triangle",
+      "description": "Numbered redline triangle that tags a note and its cloud.",
+      "html": "<span class=\"ds-tri\"><svg viewBox=\"0 0 20 18\" aria-hidden=\"true\"><path d=\"M10 1.2L19 16.8H1z\"/></svg><b>1</b></span>",
+      "css": ".ds-tri{position:relative;display:inline-grid;place-items:center;width:1.45rem;height:1.3rem}.ds-tri svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.ds-tri path{fill:var(--sheet,#f4f6f4);stroke:var(--redline,#b32914);stroke-width:1.5;stroke-linejoin:round}.ds-tri b{position:relative;top:.12rem;font-family:'Red Hat Mono',ui-monospace,monospace;font-weight:500;font-size:.66rem;color:var(--redline,#b32914);line-height:1}"
+    },
+    {
+      "name": "View Tabs",
+      "kind": "chip",
+      "refersTo": "view-tab",
+      "description": "Square lettered tabs that switch a sheet's view.",
+      "html": "<div class=\"ds-tabs\"><button class=\"ds-tab\" aria-selected=\"true\">A</button><button class=\"ds-tab\" aria-selected=\"false\">B</button></div>",
+      "css": ".ds-tabs{display:flex;gap:.35rem}.ds-tab{width:2.25rem;height:2.25rem;display:grid;place-items:center;background:transparent;color:var(--ink,#101418);border:1px solid var(--ink,#101418);cursor:pointer;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:1.1rem;transition:background-color 200ms,color 200ms}.ds-tab:hover{background:var(--hair,rgba(16,20,24,.22))}.ds-tab[aria-selected=true]{background:var(--ink,#101418);color:var(--sheet,#f4f6f4)}.ds-tab:focus-visible{outline:2px solid var(--redline,#b32914);outline-offset:2px}"
+    },
+    {
+      "name": "Register Row",
+      "kind": "card",
+      "refersTo": "register",
+      "description": "Ruled list row for older projects: name, code, links.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-row-head\">Elharafesh</span><span class=\"ds-num\">09</span><a href=\"#\">Live</a></div>",
+      "css": ".ds-row{display:flex;gap:1rem;align-items:baseline;padding:.8rem .25rem;border-top:1px solid var(--hair,rgba(16,20,24,.22));border-bottom:1px solid var(--hair,rgba(16,20,24,.22));transition:background-color 200ms}.ds-row:hover{background:color-mix(in srgb,var(--redline,#b32914) 7%,transparent)}.ds-row-head{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.04em;font-size:1.2rem}.ds-num{font-family:'Red Hat Mono',ui-monospace,monospace;font-size:.8rem;color:var(--ink-2,#3b464d)}.ds-row a{font-weight:600;text-underline-offset:3px;color:inherit}.ds-row a:hover{color:var(--redline,#b32914)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Numbered Drawing Set",
+    "overview": "The portfolio is a set of plotted construction sheets. Light mode is ink on cool bond paper under office light; dark mode is graphite on model space on a screen. Every project is its own sheet inside a 1px frame, with a ruled title block at the foot (project, scale = stack, rev, status, sheet number). One datum rail on the left carries the sheet index. The interface recedes so the project views lead.\n\nThe system is linework, not surface. Lines are 1px ink or a 22% ink hairline. There are no radii, no shadows, no fills except paper, desk and a single redline accent. Lettering is Barlow Condensed uppercase, like drawing annotation; text is Barlow; a mono appears only for sheet numbers, dates and codes.",
+    "keyCharacteristics": [
+      "Sheets with an outer 1.5px frame and an inner 1px frame; the wide-screen sheet carries grid reference letters and numbers in its margin zone.",
+      "Redline is the only accent: active sheet tick, primary action, revision clouds and triangles, hover and link emphasis.",
+      "Square corners everywhere; hierarchy comes from rules, caps and size, not depth.",
+      "Light and dark are both first-class, swapped by the `.dark` class."
+    ],
+    "rules": [
+      { "name": "The One Redline Rule", "body": "Redline marks revisions and the current location, and the one primary action per block. It is never decorative fill or a second brand colour.", "section": "colors" },
+      { "name": "The Paper-Only Rule", "body": "Surfaces are Sheet or Desk. Tints appear only as redline at 7 to 9% for row and note hover.", "section": "colors" },
+      { "name": "The Drawing Lettering Rule", "body": "Uppercase condensed is for labels, headings, buttons and navigation. Running text is Barlow in sentence case.", "section": "typography" },
+      { "name": "The Stamped Number Rule", "body": "Mono only for numbers and codes, never for prose.", "section": "typography" },
+      { "name": "The Flat Sheet Rule", "body": "Nothing floats. A new surface gets a rule or a frame, not a shadow.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do use 1px ink rules and the 22% hairline to separate everything; keep corners square.",
+      "Do reserve redline for revisions, the current location, and the primary action.",
+      "Do set labels, headings, buttons and nav in Barlow Condensed uppercase; set prose in Barlow.",
+      "Do keep every value in both themes: define new colours as paired light and dark variables.",
+      "Do give interactive elements a visible 2px redline focus ring.",
+      "Do keep motion short (200 to 280ms state changes) and degrade to static under reduced motion."
+    ],
+    "donts": [
+      "Don't add shadows, radii or gradient fills.",
+      "Don't introduce a second accent hue.",
+      "Don't use the mono for prose or for headings.",
+      "Don't fall back to a hero plus card grid or skills icon tiles; new content is a sheet or a row in a register.",
+      "Don't hardcode colours; use the sheet variables so dark mode follows."
+    ]
+  }
+}

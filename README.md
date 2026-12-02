@@ -1,71 +1,34 @@
-# Getting Started with Create React App
+# Joseph Reda Rizk — Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Personal portfolio of a front-end developer, built as a numbered drawing set: every project is a sheet with its own title block, revision clouds mark what to look at, and a sheet index runs down the left edge.
 
-## Available Scripts
+**Live:** https://my-portfolio-lyart-six-41.vercel.app
 
-In the project directory, you can run:
+## Stack
 
-### `npm start`
+React 19 · Vite 7 · Tailwind CSS 4 · self-hosted fonts (Barlow, Barlow Condensed, Red Hat Mono through `@fontsource`). No runtime dependencies besides React.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Run it
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```bash
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # production build in dist/
+npm run preview  # serve dist/
+```
 
-### `npm test`
+## Where things live
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Path | What it holds |
+| --- | --- |
+| `src/data/projects.js` | The lead sheets, the earlier-work register and the skills schedule. Add a project here and it gets its own sheet. |
+| `src/data/profile.js` | Name, about text, contact links, CV link. |
+| `src/components/` | One component per sheet type, the title block, the revision cloud and the sheet index. |
+| `src/assets/projects/` | Screenshots (webp, 1600 px wide). |
+| `vercel.json` | Redirects the old `/portfolio` path to `/`. |
 
-### `npm run build`
+Screenshots of ContechDC show demonstration data created for this page, not real project records.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Add a project
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-"# my_portfolio-" 
+Append an object to `sheets` in `src/data/projects.js` with `slug`, `title`, `short`, `summary`, `stack`, `status`, `rev`, `repo`, `live` and one or more `views`. A view can carry `marks`: `[left, top, width, height]` boxes in percent of the screenshot, each with the note it points to.
