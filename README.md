@@ -1,71 +1,36 @@
-# Getting Started with Create React App
+# Joseph Reda Rizk — Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Personal portfolio of a front-end developer. Five projects, each shown in a real capture with live and source links. The lead project, ContechDC, can be tried in the browser in any of its three roles.
 
-## Available Scripts
+**Live:** https://my-portfolio-lyart-six-41.vercel.app
+**ContechDC demo:** https://my-portfolio-lyart-six-41.vercel.app/contechdc/ (accounts `admin.demo`, `dc.demo`, `engineer.demo`, password `Demo@2026`; invented sample data)
 
-In the project directory, you can run:
+## Stack
 
-### `npm start`
+React 19 · Vite 7 · Tailwind CSS 4 · self-hosted fonts (Schibsted Grotesk, JetBrains Mono through `@fontsource`). The ContechDC demo is a Node.js serverless function with no npm dependencies, using the built-in `node:sqlite` (Node 22).
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Run it
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```bash
+npm install
+npm run dev      # http://localhost:5173 (the static site; the demo API runs only on Vercel)
+npm run build    # production build in dist/
+npm run preview  # serve dist/
+```
 
-### `npm test`
+## Where things live
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Path | What it holds |
+| --- | --- |
+| `src/data/projects.js` | The featured project (ContechDC and its demo roles), the other projects, and the skills list. |
+| `src/data/profile.js` | Name, about text, contact links, CV link. |
+| `src/components/` | Header, featured project, case rows, browser frame, about, contact. |
+| `src/assets/projects/` | Screenshots (webp, 1440 x 900), each with a `.json` note on where it came from. |
+| `api/contechdc.js` | Serverless function that runs the ContechDC backend for the public demo. |
+| `contechdc-demo/` | Vendored ContechDC backend, Word templates and the seeded demo database. See its README. |
+| `public/contechdc/` | The ContechDC frontend, built for the `/contechdc/` path. |
+| `vercel.json` | Demo routing, the function's included files, and redirects. |
 
-### `npm run build`
+## Add a project
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-"# my_portfolio-" 
+Append an object to `projects` in `src/data/projects.js` with `slug`, `title`, `year`, `summary`, `built`, `stack`, `live`, `repo`, `url` (shown in the frame's address bar), `src` and `alt`.
