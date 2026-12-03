@@ -1,18 +1,19 @@
 # Joseph Reda Rizk — Portfolio
 
-Personal portfolio of a front-end developer, built as a numbered drawing set: every project is a sheet with its own title block, revision clouds mark what to look at, and a sheet index runs down the left edge.
+Personal portfolio of a front-end developer. Five projects, each shown in a real capture with live and source links. The lead project, ContechDC, can be tried in the browser in any of its three roles.
 
 **Live:** https://my-portfolio-lyart-six-41.vercel.app
+**ContechDC demo:** https://my-portfolio-lyart-six-41.vercel.app/contechdc/ (accounts `admin.demo`, `dc.demo`, `engineer.demo`, password `Demo@2026`; invented sample data)
 
 ## Stack
 
-React 19 · Vite 7 · Tailwind CSS 4 · self-hosted fonts (Barlow, Barlow Condensed, Red Hat Mono through `@fontsource`). No runtime dependencies besides React.
+React 19 · Vite 7 · Tailwind CSS 4 · self-hosted fonts (Schibsted Grotesk, JetBrains Mono through `@fontsource`). The ContechDC demo is a Node.js serverless function with no npm dependencies, using the built-in `node:sqlite` (Node 22).
 
 ## Run it
 
 ```bash
 npm install
-npm run dev      # http://localhost:5173
+npm run dev      # http://localhost:5173 (the static site; the demo API runs only on Vercel)
 npm run build    # production build in dist/
 npm run preview  # serve dist/
 ```
@@ -21,14 +22,15 @@ npm run preview  # serve dist/
 
 | Path | What it holds |
 | --- | --- |
-| `src/data/projects.js` | The lead sheets, the earlier-work register and the skills schedule. Add a project here and it gets its own sheet. |
+| `src/data/projects.js` | The featured project (ContechDC and its demo roles), the other projects, and the skills list. |
 | `src/data/profile.js` | Name, about text, contact links, CV link. |
-| `src/components/` | One component per sheet type, the title block, the revision cloud and the sheet index. |
-| `src/assets/projects/` | Screenshots (webp, 1600 px wide). |
-| `vercel.json` | Redirects the old `/portfolio` path to `/`. |
-
-Screenshots of ContechDC show demonstration data created for this page, not real project records.
+| `src/components/` | Header, featured project, case rows, browser frame, about, contact. |
+| `src/assets/projects/` | Screenshots (webp, 1440 x 900), each with a `.json` note on where it came from. |
+| `api/contechdc.js` | Serverless function that runs the ContechDC backend for the public demo. |
+| `contechdc-demo/` | Vendored ContechDC backend, Word templates and the seeded demo database. See its README. |
+| `public/contechdc/` | The ContechDC frontend, built for the `/contechdc/` path. |
+| `vercel.json` | Demo routing, the function's included files, and redirects. |
 
 ## Add a project
 
-Append an object to `sheets` in `src/data/projects.js` with `slug`, `title`, `short`, `summary`, `stack`, `status`, `rev`, `repo`, `live` and one or more `views`. A view can carry `marks`: `[left, top, width, height]` boxes in percent of the screenshot, each with the note it points to.
+Append an object to `projects` in `src/data/projects.js` with `slug`, `title`, `year`, `summary`, `built`, `stack`, `live`, `repo`, `url` (shown in the frame's address bar), `src` and `alt`.

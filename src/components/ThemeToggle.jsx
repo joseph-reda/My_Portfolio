@@ -1,10 +1,16 @@
 import { Moon, Sun } from "./icons.jsx";
 
-export function ThemeToggle({ dark, onToggle, compact = false }) {
+export function ThemeToggle({ dark, onToggle }) {
   return (
-    <button type="button" onClick={onToggle} className="theme-toggle" aria-pressed={dark} aria-label="Dark theme">
+    <button
+      type="button"
+      onClick={onToggle}
+      className="icon-btn"
+      aria-pressed={dark}
+      aria-label="Dark theme"
+      title={dark ? "Switch to light theme" : "Switch to dark theme"}
+    >
       {dark ? <Moon /> : <Sun />}
-      {!compact && <span>{dark ? "Dark" : "Light"}</span>}
     </button>
   );
 }

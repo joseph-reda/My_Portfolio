@@ -1,44 +1,61 @@
-import { useMemo } from "react";
-import { SheetIndex } from "./components/SheetIndex.jsx";
-import { CoverSheet } from "./components/CoverSheet.jsx";
-import { ProjectSheet } from "./components/ProjectSheet.jsx";
-import { RegisterSheet } from "./components/RegisterSheet.jsx";
-import { StackSheet } from "./components/StackSheet.jsx";
-import { ContactSheet } from "./components/ContactSheet.jsx";
-import { sheets } from "./data/projects.js";
-import { useActiveSheet } from "./hooks/useActiveSheet.js";
+import { Header } from "./components/Header.jsx";
+import { Featured } from "./components/Featured.jsx";
+import { CaseRow } from "./components/CaseRow.jsx";
+import { About } from "./components/About.jsx";
+import { Contact } from "./components/Contact.jsx";
+import { Download } from "./components/icons.jsx";
 import { useTheme } from "./hooks/useTheme.js";
+import { profile } from "./data/profile.js";
+import { projects } from "./data/projects.js";
 
 export default function App() {
   const [dark, toggleTheme] = useTheme();
-  const items = useMemo(
-    () => [
-      { id: "cover", label: "Cover" },
-      ...sheets.map((s) => ({ id: s.slug, label: s.short })),
-      { id: "register", label: "Earlier work" },
-      { id: "stack", label: "Skills" },
-      { id: "contact", label: "Contact" },
-    ],
-    [],
-  );
-  const ids = useMemo(() => items.map((i) => i.id), [items]);
-  const active = useActiveSheet(ids);
-  const total = items.length - 1;
-  const registerNumber = sheets.length + 1;
 
   return (
     <>
-      <a href="#sheets" className="skip-link">Skip to the sheets</a>
-      <SheetIndex items={items} active={active} dark={dark} onToggleTheme={toggleTheme} />
-      <main id="sheets" className="sheets">
-        <CoverSheet total={total} />
-        {sheets.map((project, i) => (
-          <ProjectSheet key={project.slug} project={project} number={i + 1} total={total} />
-        ))}
-        <RegisterSheet number={registerNumber} total={total} />
-        <StackSheet number={registerNumber + 1} total={total} />
-        <ContactSheet number={registerNumber + 2} total={total} />
+      <a href="#main" className="skip-link">Skip to content</a>
+      <Header dark={dark} onToggleTheme={toggleTheme} />
+      <main id="main">
+        <section id="top" className="intro wrap" aria-labelledby="intro-name">
+          <div className="intro-name-block">
+            <h1 id="intro-name" className="display">{profile.name}</h1>
+            <p className="intro-role">
+              {profile.role} <span aria-hidden="true">·</span> {profile.place}
+              <span className="status"><span className="status-dot" aria-hidden="true" />{profile.availability}</span>
+            </p>
+          </div>
+          <div className="intro-side">
+            <p className="intro-line">{profile.line}</p>
+            <div className="intro-actions">
+              <a href="#contact" className="btn btn-primary">Contact me</a>
+              <a href={profile.cv} target="_blank" rel="noopener noreferrer" className="btn btn-quiet">
+                Download CV <Download />
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <Featured />
+
+        <section id="work" className="section wrap" aria-labelledby="work-title">
+          <h2 id="work-title" className="section-title">More work</h2>
+          <div className="cases">
+            {projects.map((project) => (
+              <CaseRow key={project.slug} project={project} />
+            ))}
+          </div>
+        </section>
+
+        <About />
+        <Contact />
       </main>
+      <footer className="site-footer wrap">
+        <span>© {new Date().getFullYear()} {profile.name}</span>
+        <span>
+          Built with React, Vite and Tailwind CSS.{" "}
+          <a href="https://github.com/joseph-reda/My_Portfolio" target="_blank" rel="noopener noreferrer">Source</a>
+        </span>
+      </footer>
     </>
   );
 }

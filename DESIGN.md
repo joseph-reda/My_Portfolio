@@ -1,210 +1,283 @@
 ---
 name: Joseph Reda Rizk Portfolio
-description: A numbered construction drawing set where every project is a sheet with its own title block.
+description: A working developer's case-study index on cool paper, where the lead project opens in a browser frame and can be tried, not only looked at.
 colors:
-  ink: "#101418"
-  ink-2: "#3b464d"
-  sheet: "#f4f6f4"
-  desk: "#dfe3e1"
-  redline: "#b32914"
-  on-red: "#ffffff"
-  ink-dark: "#e6ebee"
-  ink-2-dark: "#a3aeb5"
-  sheet-dark: "#0f1317"
-  desk-dark: "#090b0d"
-  redline-dark: "#ff6a4d"
-  on-red-dark: "#0f1317"
+  ground: "#f4f5f2"
+  surface: "#ffffff"
+  bar: "#eceeea"
+  ink: "#14181d"
+  ink-2: "#4a525b"
+  rule: "rgba(20, 24, 29, 0.13)"
+  rule-strong: "rgba(20, 24, 29, 0.28)"
+  accent: "#0d6b4f"
+  accent-hover: "#0a5840"
+  on-accent: "#ffffff"
+  accent-soft: "#dfeee7"
+  ground-dark: "#0f1214"
+  surface-dark: "#171b1e"
+  bar-dark: "#1d2226"
+  ink-dark: "#e8ecea"
+  ink-2-dark: "#a4adb0"
+  rule-dark: "rgba(232, 236, 234, 0.12)"
+  rule-strong-dark: "rgba(232, 236, 234, 0.3)"
+  accent-dark: "#45d19a"
+  accent-hover-dark: "#6adcae"
+  on-accent-dark: "#0b1a13"
+  accent-soft-dark: "rgba(69, 209, 154, 0.14)"
 typography:
   display:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "clamp(4rem, 6.4vw, 6rem)"
-    fontWeight: 700
-    lineHeight: 0.88
-    letterSpacing: "-0.005em"
-  headline:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "clamp(2.4rem, 8vw, 3.4rem)"
-    fontWeight: 700
+    fontFamily: "Schibsted Grotesk Variable, Segoe UI, system-ui, sans-serif"
+    fontSize: "clamp(2.75rem, 6.2vw, 5.4rem)"
+    fontWeight: 720
     lineHeight: 0.95
-    letterSpacing: "0.005em"
-  title:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "1.55rem"
+    letterSpacing: "-0.035em"
+  headline:
+    fontFamily: "Schibsted Grotesk Variable, Segoe UI, system-ui, sans-serif"
+    fontSize: "clamp(2rem, 4vw, 3rem)"
     fontWeight: 700
-    lineHeight: 1
-    letterSpacing: "0.02em"
+    lineHeight: 1.05
+    letterSpacing: "-0.03em"
+  title-lg:
+    fontFamily: "Schibsted Grotesk Variable, Segoe UI, system-ui, sans-serif"
+    fontSize: "clamp(2rem, 3.4vw, 2.6rem)"
+    fontWeight: 700
+    lineHeight: 1.1
+    letterSpacing: "-0.02em"
+  title:
+    fontFamily: "Schibsted Grotesk Variable, Segoe UI, system-ui, sans-serif"
+    fontSize: "clamp(1.5rem, 2.4vw, 1.9rem)"
+    fontWeight: 700
+    lineHeight: 1.1
+    letterSpacing: "-0.02em"
+  lead:
+    fontFamily: "Schibsted Grotesk Variable, Segoe UI, system-ui, sans-serif"
+    fontSize: "clamp(1.15rem, 1.6vw, 1.3rem)"
+    fontWeight: 400
+    lineHeight: 1.45
   body:
-    fontFamily: "Barlow, system-ui, sans-serif"
+    fontFamily: "Schibsted Grotesk Variable, Segoe UI, system-ui, sans-serif"
     fontSize: "1.0625rem"
     fontWeight: 400
     lineHeight: 1.6
   label:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "0.75rem"
-    fontWeight: 600
-    letterSpacing: "0.1em"
+    fontFamily: "Schibsted Grotesk Variable, Segoe UI, system-ui, sans-serif"
+    fontSize: "0.95rem"
+    fontWeight: 650
+    letterSpacing: "-0.005em"
   mono:
-    fontFamily: "Red Hat Mono, ui-monospace, monospace"
-    fontSize: "0.8rem"
+    fontFamily: "JetBrains Mono, ui-monospace, Cascadia Mono, monospace"
+    fontSize: "0.86em"
     fontWeight: 400
+    letterSpacing: "0em"
 rounded:
-  none: "0px"
+  url: "6px"
+  nav: "7px"
+  tab: "8px"
+  control: "9px"
+  frame: "11px"
+  panel: "12px"
+  pill: "999px"
 spacing:
-  xs: "0.4rem"
-  sm: "0.75rem"
-  md: "1.25rem"
-  lg: "2rem"
-  zone: "1.35rem"
-  rail: "15rem"
+  gutter: "clamp(1.25rem, 4vw, 2.5rem)"
+  container: "1240px"
+  section: "clamp(3.5rem, 8vw, 6rem)"
+  case: "clamp(2rem, 4vw, 3rem)"
+  xs: "0.25rem"
+  sm: "0.5rem"
+  md: "0.75rem"
+  lg: "1.25rem"
+  xl: "2rem"
 components:
-  button:
-    backgroundColor: "transparent"
-    textColor: "{colors.ink}"
-    typography: "{typography.label}"
-    rounded: "{rounded.none}"
-    padding: "0.45rem 0.85rem"
-  button-hover:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.sheet}"
   button-primary:
-    backgroundColor: "{colors.redline}"
-    textColor: "{colors.on-red}"
-    rounded: "{rounded.none}"
-    padding: "0.45rem 0.85rem"
+    backgroundColor: "{colors.accent}"
+    textColor: "{colors.on-accent}"
+    rounded: "{rounded.control}"
+    padding: "0.65rem 1.15rem"
+    height: "2.9rem"
   button-primary-hover:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.sheet}"
-  sheet:
-    backgroundColor: "{colors.sheet}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.none}"
-    padding: "1.35rem"
-  view-tab:
+    backgroundColor: "{colors.accent-hover}"
+  button-quiet:
     backgroundColor: "transparent"
     textColor: "{colors.ink}"
-    rounded: "{rounded.none}"
-    size: "2.25rem"
-  view-tab-selected:
+    rounded: "{rounded.control}"
+    padding: "0.65rem 1.15rem"
+    height: "2.9rem"
+  button-quiet-sm:
+    textColor: "{colors.ink}"
+    rounded: "{rounded.control}"
+    padding: "0.4rem 0.85rem"
+    height: "2.35rem"
+  icon-button:
+    textColor: "{colors.ink}"
+    rounded: "{rounded.control}"
+    size: "2.35rem"
+  role-tab:
+    textColor: "{colors.ink-2}"
+    rounded: "{rounded.tab}"
+    padding: "0.45rem 0.9rem"
+  role-tab-selected:
     backgroundColor: "{colors.ink}"
-    textColor: "{colors.sheet}"
+    textColor: "{colors.ground}"
+  browser-frame:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.frame}"
+  browser-frame-bar:
+    backgroundColor: "{colors.bar}"
+    textColor: "{colors.ink-2}"
+    height: "2.25rem"
+    padding: "0 0.75rem"
+  demo-box:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.panel}"
+    padding: "1.1rem"
+  nav-link:
+    textColor: "{colors.ink-2}"
+    rounded: "{rounded.nav}"
+    padding: "0.4rem 0.7rem"
 ---
 
 # Design System: Joseph Reda Rizk Portfolio
 
 ## Overview
 
-**Creative North Star: "The Numbered Drawing Set"**
+**Creative North Star: "The Working Index"**
 
-The portfolio is a set of plotted construction sheets. Light mode is ink on cool bond paper under office light; dark mode is graphite on model space on a screen. Every project is its own sheet inside a 1px frame, with a ruled title block at the foot (project, scale = stack, rev, status, sheet number). One datum rail on the left carries the sheet index. The interface recedes so the project views lead.
+A calm, professional case-study index printed on cool paper in graphite ink, where the work is shown inside real browser windows and the lead project can be opened and used. The interface recedes: one neutral sans family, hairline rules, gentle 9 to 12px corners, and a single committed site-green accent reserved for the actions that matter. Nothing is costumed; the screenshots carry the colour and texture of each project, and the page around them stays quiet.
 
-The system is linework, not surface. Lines are 1px ink or a 22% ink hairline. There are no radii, no shadows, no fills except paper, desk and a single redline accent. Lettering is Barlow Condensed uppercase, like drawing annotation; text is Barlow; a mono appears only for sheet numbers, dates and codes.
+Density is comfortable and editorial rather than dashboard-tight. Names and headings are set large and tight; prose stays at a readable 1.0625rem on 1.6 leading with measures capped near 34 to 66 characters. Depth is almost entirely flat: rules and tonal steps (ground, surface, chrome bar) separate things, and exactly one browser frame per page is lifted off the paper.
+
+Every value exists as a light and dark pair. Light is cool paper and graphite with deep site green; dark is a graphite ground with a mint accent. The world replaced an earlier construction drawing-set costume (condensed type, redline accent, square corners); none of that vocabulary carries forward.
 
 **Key Characteristics:**
-- Sheets with an outer 1.5px frame and an inner 1px frame; the wide-screen sheet carries grid reference letters and numbers in its margin zone.
-- Redline is the only accent: active sheet tick, primary action, revision clouds and triangles, hover and link emphasis.
-- Square corners everywhere; hierarchy comes from rules, caps and size, not depth.
-- Light and dark are both first-class, swapped by the `.dark` class.
+- Cool paper ground, white surfaces, graphite ink, one site-green accent.
+- Schibsted Grotesk for all text; JetBrains Mono only for literal machine strings.
+- Real captures inside quiet browser frames with the true URL in the chrome bar.
+- Flat by default; one lifted lead frame.
+- Hairline rules as the main structural device.
+- Paired light and dark themes from the same token names.
 
 ## Colors
 
-Cool paper and ink, with a single plotter-red revision mark.
+A restrained cool-neutral palette with one saturated, committed accent; colour comes from the project captures, not from the chrome.
 
 ### Primary
-- **Redline** (light #b32914, dark #ff6a4d): the only accent. Active rail tick and section number, primary button fill, revision clouds and numbered triangles, focus ring, text selection, hover colour on links, link colour for "used on" references.
+- **Site Green** (accent; mint in dark): the primary button, the link hover colour, the contact email underline, text selection, focus rings, the status dot and the square bullets of build lists. It is the only chromatic colour the interface itself uses.
+- **Deep Site Green** (accent-hover): hover state of the primary button only.
+- **Green Wash** (accent-soft): the tinted background of a small status pill; never a section or card fill.
 
 ### Neutral
-- **Ink** (light #101418, dark #e6ebee): text, frames, rules, button borders, inverted hover fill.
-- **Ink 2** (light #3b464d, dark #a3aeb5): secondary text, labels, inactive nav, grid letters.
-- **Sheet** (light #f4f6f4, dark #0f1317): the sheet surface and the text colour on inverted ink fills.
-- **Desk** (light #dfe3e1, dark #090b0d): the page behind the sheets, the rail, topbar and image placeholders.
-- **Hairline** (ink at 22% alpha): secondary rules, margin-zone dividers, list row separators.
-- **On Red** (light #ffffff, dark #0f1317): text on a redline fill.
+- **Cool Paper** (ground): the page background and the translucent sticky header.
+- **White Surface** (surface): browser frames, the demo panel, the role tablist track and the URL pill.
+- **Chrome Grey** (bar): browser frame chrome bar and the empty image well behind captures.
+- **Graphite Ink** (ink): headings, body text, the selected role tab fill and the wordmark tile.
+- **Slate** (ink-2): secondary text (summaries, ledes, meta lines, years, nav links, footer).
+- **Hairline** (rule): section dividers, list row rules, panel borders, frame chrome divider.
+- **Strong Hairline** (rule-strong): browser frame borders, quiet button and icon button borders, link underline colour at rest.
 
 ### Named Rules
-**The One Redline Rule.** Redline marks revisions and the current location, and the one primary action per block. It is never decorative fill or a second brand colour.
-**The Paper-Only Rule.** Surfaces are Sheet or Desk. Tints appear only as redline at 7 to 9% for row and note hover.
+**The One Green Rule.** Site green is the only chromatic colour the interface uses, and it marks action or state: the primary button, hover, focus, selection. There is no second accent, and green never fills a section.
+
+**The Paired Theme Rule.** Every colour is defined once for light and once for dark under the same token name; components read the token, never a theme-specific literal.
 
 ## Typography
 
-**Display Font:** Barlow Condensed (with Arial Narrow, sans-serif), 500/600/700
-**Body Font:** Barlow (with system-ui, sans-serif), 400/500/600
-**Label/Mono Font:** Red Hat Mono (with ui-monospace), 400/500, tabular numerals
+**Display Font:** Schibsted Grotesk Variable (with Segoe UI, system-ui)
+**Body Font:** Schibsted Grotesk Variable
+**Label/Mono Font:** JetBrains Mono (with ui-monospace, Cascadia Mono)
 
-**Character:** Condensed uppercase drawing lettering over a plain humanist text face. The mono reads as a stamped sheet number.
+**Character:** One sturdy, contemporary grotesk does all the speaking, set large and tight for names and headings, open and plain for reading. The mono appears only where the text is literally something a machine reads.
 
 ### Hierarchy
-- **Display** (700, clamp(4rem, 6.4vw, 6rem), 0.88): the name on the cover sheet only.
-- **Headline** (700, clamp(2.4rem, 8vw, 3.4rem), 0.95): project names (up to 3rem) and table sheet headings.
-- **Title** (700, 1.55rem, 1): title block project name and rail name. Group headings at 1.35rem, register row heads at 1.2rem (600).
-- **Body** (400, 1.0625rem, 1.6): summaries and intros, 60 to 62ch; note rows 0.95rem; captions 0.875rem in Ink 2.
-- **Label** (600, 0.75 to 1rem, 0.04 to 0.1em, uppercase): title block labels, table heads, buttons (1rem, 0.06em), rail links (1.02rem, 0.05em).
-- **Mono** (400/500, 0.66 to 0.8rem): sheet numbers, revision numbers inside triangles, register codes.
+- **Display** (720, clamp 2.75 to 5.4rem, 0.95, -0.035em, balanced): the owner's name in the intro band only.
+- **Headline** (700, clamp 2 to 3rem, 1.05, -0.03em): section titles (More work, About, the contact question).
+- **Title Large** (700, clamp 2 to 2.6rem, 1.1, -0.02em): the featured project's name.
+- **Title** (700, clamp 1.5 to 1.9rem, 1.1, -0.02em): case row project names.
+- **Lead** (400, clamp 1.15 to 1.3rem, 1.45, max 34ch): the one-sentence positioning line.
+- **Body** (400, 1.0625rem, 1.6): all prose; about text capped at 66ch, contact text at 52ch.
+- **Label** (650, 0.95rem, -0.005em): minor headings such as "What I built" and skill group names. Sentence case, never uppercase.
+- **Mono** (400, 0.86em of context): URLs in frame bars, demo usernames and the demo password.
 
 ### Named Rules
-**The Drawing Lettering Rule.** Uppercase condensed is for labels, headings, buttons and navigation. Running text is Barlow in sentence case.
-**The Stamped Number Rule.** Mono only for numbers and codes, never for prose.
+**The Literal Mono Rule.** JetBrains Mono is for strings a visitor might type or a browser would show: URLs, usernames, passwords. Never for labels, dates, headings or decoration.
+
+**The Tight Large Rule.** Tracking tightens as size grows (-0.035em at display, -0.03em at headline, -0.02em at title); body and labels stay near zero.
 
 ## Layout
 
-A fixed 15rem datum rail on the left from 1024px up; the sheets stack in a column to its right with 1.25rem padding and gap (0.5rem on mobile, 1rem from 640px). Below 1024px the rail becomes a sticky topbar with a horizontally scrolling index. Wide sheets are at least a viewport tall, with a 1.35rem margin zone carrying reference letters (top and bottom) and numbers (sides).
+A single centred column (max 1240px) with a fluid gutter (clamp 1.25 to 2.5rem). Composition uses asymmetric two-column grids on 12ths, collapsing to one column below the breakpoint:
+- Intro band: 7/5 split from 1024px, bottom-aligned (name left, positioning line and actions right).
+- Featured stage: 8/4 split from 1024px, frame left spanning both rows, project name and demo panel right. Below 1024px the name and summary come before the tabs and the frame.
+- Case rows: 7/5 split from 900px, capture left, copy right, vertically centred; every row keeps the same orientation.
+- About: 4/8 split from 900px (portrait, then text and skills). Skills run 2 columns, 4 from 1100px.
+- Contact: 7/5 split from 900px, bottom-aligned.
 
-Sheet bodies are two columns on wide screens: cover is text and key plan (1fr, 1.02fr); project sheets are views and a 22rem notes column; contact is an 18rem portrait and rows. Table sheets are a registers list that collapses to stacked rows on mobile and becomes a real table at 1024px; the skills schedule is two columns from 768px. The title block is a 6-column grid on mobile and 12 on wide, with the action cells at the foot. On mobile the cover actions sit under the role, above the about text, and are hidden on wide screens where the title block carries them.
-
-Spacing is a loose rem rhythm: 0.4, 0.75, 1.25, 2, 2.25rem for padding; 1.5 to 2.5rem for gaps between body columns.
+Sections are separated by a 1px rule that spans the content column but not the gutters, with section padding of clamp 3.5 to 6rem. Case rows are separated by a rule between rows and padded clamp 2 to 3rem. Small spacing steps run 0.25, 0.5, 0.75, 1.25 and 2rem. The sticky header is 4rem tall; anchor scrolling is offset by 5rem. Below 640px the wordmark name hides (the tile remains) and the role tabs become an equal three-column grid with short labels.
 
 ## Elevation & Depth
 
-Flat. Depth is conveyed by frames (1.5px outer, 1px inner), ruled cells and inverted fills on hover. There are no box shadows. The only layered element is the enlarged-view dialog, a framed sheet over a desk-coloured backdrop at 82% opacity with a 4px blur.
+The system is flat. Depth comes from tonal steps (cool paper ground, white surface, grey chrome bar) and hairline rules. The sticky header uses a translucent ground with a saturate-and-blur backdrop rather than a shadow. Exactly one shadow exists: the lift under the lead browser frame. Case row captures respond to hover by rising 4px and darkening their border, not by gaining a shadow.
+
+### Shadow Vocabulary
+- **Lead lift** (`box-shadow: 0 28px 56px -28px rgba(20, 24, 29, 0.32), 0 2px 8px rgba(20, 24, 29, 0.06)`; dark: `0 28px 56px -24px rgba(0, 0, 0, 0.7), 0 2px 8px rgba(0, 0, 0, 0.3)`): the single featured browser frame.
 
 ### Named Rules
-**The Flat Sheet Rule.** Nothing floats. A new surface gets a rule or a frame, not a shadow.
+**The One Lifted Frame Rule.** One browser frame per page carries the lift: the lead project. Every other surface sits flat on the paper.
 
 ## Shapes
 
-Zero radius everywhere. Rectangles, 1px ink borders, 16:10 view frames, a 900:1056 portrait. The only non-rectilinear forms are drawing marks: the scalloped revision cloud (redline, 1.7px, round caps) and the numbered revision triangle (sheet fill, redline 1.5px stroke). Clouds draw themselves once when a sheet enters view (1100ms), and are static under reduced motion.
+Gently rounded, nested corners that grow with the size of the object: 6px for the URL pill inside the chrome bar and for focus rings, 7px for nav links and the wordmark tile, 8px for role tabs, 9px for buttons and icon buttons, 11px for browser frames and the tablist track, 12px for the demo panel and the portrait. Fully round (999px) only for the small status pill; build-list bullets are 0.45rem squares with 2px corners. Borders are always 1px hairlines; frames clip their captures with overflow hidden, and captures fill a fixed 1440 by 900 aspect ratio anchored to the top.
 
 ## Components
 
 ### Buttons
-- **Shape:** square, 1px ink border, uppercase condensed label with a small trailing arrow icon.
-- **Primary:** redline fill, On Red text, 0.45rem 0.85rem padding.
-- **Hover / Focus:** fill inverts to ink with sheet text (200ms); the arrow nudges 2px up-right. Focus is a 2px redline outline with 2px offset.
-- **Secondary:** transparent with ink border; same hover.
+Plain, confident and compact; the arrow icon nudges up and right on hover.
+- **Shape:** gently rounded (9px), min height 2.9rem, 1px border slot, weight 600.
+- **Primary:** site green fill with on-accent text (0.65rem 1.15rem). Hover deepens the green. One primary per view region.
+- **Quiet:** transparent with a strong hairline border and ink text; hover adds a 6% ink wash and darkens the border to slate.
+- **Small:** 2.35rem tall, 0.4rem 0.85rem, 0.9rem text; used in the header (CV) and case rows (Live site).
+- **Active:** presses down 1px. **Focus:** 2px site-green outline, 3px offset.
+- **Icon button:** 2.35rem square, strong hairline border, 9px radius; the theme toggle.
 
-### Sheet and Title Block
-- Sheet: Sheet-colour surface, 1.5px ink frame, inner 1px frame. Title block: ruled grid at the foot with Label caption above each Body-size value; Title-size project name; actions in the last cell.
+### Text links
+Underlined in strong hairline at rest (1px, 0.22em offset), weight 600; on hover the text turns site green and the underline takes the text colour. Trailing arrow or code icon marks external destinations.
 
-### Datum Rail / Topbar
-- Rail links: condensed uppercase with a mono number. Hover grows a 1rem ink tick at the right; the current sheet shows a 1.5rem 2px redline tick and a redline number. Topbar: current link is redline with a 2px redline underline.
+### Role Tabs
+A segmented tablist on a white track (11px, hairline border, 0.25rem inset). Tabs are 8px, slate text; the selected tab fills graphite with paper text. Arrow keys, Home and End move selection. Changing role crossfades the capture: the outgoing image blurs (8px) and scales to 1.02 while fading, over 460ms (scale 620ms) on the expo-out curve.
 
-### Key Plan
-- One large and three small 16:10 thumbnails, 1px ink frame, caption with redline mono sheet number. Hover draws a 2px redline outline at 3px offset and scales the image 1.03.
+### Browser Frame (signature)
+- **Corner Style:** 11px, 1px strong hairline border, clipped.
+- **Chrome bar:** 2.25rem tall, grey bar fill, hairline divider below, holding a 6px white URL pill with a 12px lock icon and the real URL in mono.
+- **View:** 1440 by 900 aspect, capture covers from the top.
+- **Lead variant:** carries the lead lift. **Linked variant (case rows):** rises 4px on hover over 320ms and its border darkens to slate.
 
-### View Tabs and Notes
-- Square 2.25rem tabs lettered A, B, C; selected is ink-filled. Notes are ruled rows with a redline triangle number; hover or focus tints redline 9% and highlights the matching cloud (others dim to 25%).
+### Cards / Containers
+The demo panel is the only boxed container: white surface, hairline border, 12px, 1.1rem padding, items on a 0.85rem gap. Everything else is separated by rules, not boxes.
 
-### Register
-- Ruled rows, uppercase condensed row heads, mono codes, semibold underlined links; row hover tints redline 7%.
+### Lists
+Build lists and skill lists are rows separated by top hairlines. Build list rows carry a small square site-green bullet; skill rows have none.
 
-### Enlarge Dialog
-- Native dialog up to 1700px wide, framed like a sheet, with a ruled bar and a scrollable full-size image.
+### Navigation
+Sticky header on translucent ground with backdrop blur and a bottom hairline. Wordmark is a 2rem graphite tile with paper initials beside the name at weight 650. Section links are slate, 0.95rem weight 500, 7px hover wash in 6% ink. Right side holds the theme icon button and the small quiet CV button.
 
-### Theme Toggle
-- Bordered condensed label button, inverts on hover; pinned to the foot of the rail on wide screens.
+### Contact rows
+A definition list of label (slate, 6.5rem column) and value (ink, weight 600, green on hover), rows bounded by hairlines top and bottom. The email above them is set at headline-adjacent size with a 2px site-green underline.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** use 1px ink rules and the 22% hairline to separate everything; keep corners square.
-- **Do** reserve redline for revisions, the current location, and the primary action.
-- **Do** set labels, headings, buttons and nav in Barlow Condensed uppercase; set prose in Barlow.
-- **Do** keep every value in both themes: define new colours as paired light and dark variables.
-- **Do** give interactive elements a visible 2px redline focus ring.
-- **Do** keep motion short (200 to 280ms state changes) and degrade to static under reduced motion.
+- **Do** show work as real captures inside the browser frame, with the actual URL in the chrome bar.
+- **Do** keep the lift on one frame only: the lead project.
+- **Do** separate sections and rows with 1px hairlines that stop at the gutters.
+- **Do** define every colour as a light and dark pair and read it through the token.
+- **Do** reserve site green for actions, hover, focus, selection and small markers.
+- **Do** keep case rows in one consistent orientation, capture left and copy right.
+- **Do** honour reduced motion: transitions drop to zero and smooth scrolling turns off.
 
 ### Don't:
-- **Don't** add shadows, radii or gradient fills.
-- **Don't** introduce a second accent hue.
-- **Don't** use the mono for prose or for headings.
-- **Don't** fall back to a hero plus card grid or skills icon tiles; new content is a sheet or a row in a register.
-- **Don't** hardcode colours; use the sheet variables so dark mode follows.
+- **Don't** add shadows to cards, buttons, case frames or the header.
+- **Don't** introduce a second accent colour or fill sections with green.
+- **Don't** use JetBrains Mono for anything other than URLs, usernames and passwords.
+- **Don't** number case rows or sections; the order carries no information.
+- **Don't** put small uppercase labels above headings.
+- **Don't** bring back the drawing-set vocabulary: condensed display type, redline accent, square corners, sheet numbers.
+- **Don't** use corners outside the 6 to 12px nested ramp, except the fully round status pill.

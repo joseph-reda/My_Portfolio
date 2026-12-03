@@ -1,37 +1,59 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T00:00:00Z",
+  "generatedAt": "2026-12-03T00:00:00Z",
   "title": "Design System: Joseph Reda Rizk Portfolio",
   "extensions": {
     "colorMeta": {
-      "redline": { "role": "primary", "displayName": "Redline", "canonical": "#b32914", "tonalRamp": ["#3d0e06", "#5e1609", "#82200d", "#b32914", "#d4513a", "#e8806c", "#f4b3a6", "#fbe0da"] },
-      "redline-dark": { "role": "primary", "displayName": "Redline (dark)", "canonical": "#ff6a4d", "tonalRamp": ["#4a1408", "#7a2512", "#b03a22", "#e0513a", "#ff6a4d", "#ff9580", "#ffbcae", "#ffe1da"] },
-      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#101418", "tonalRamp": ["#101418", "#1f272d", "#3b464d", "#5a666d", "#7e898f", "#a3acb1", "#c8cfd2", "#e6eaec"] },
-      "ink-2": { "role": "neutral", "displayName": "Ink 2", "canonical": "#3b464d", "tonalRamp": ["#101418", "#242d33", "#3b464d", "#56626a", "#768189", "#99a3a9", "#bfc6ca", "#e1e5e7"] },
-      "sheet": { "role": "neutral", "displayName": "Bond Sheet", "canonical": "#f4f6f4", "tonalRamp": ["#9aa09b", "#b4bab5", "#c9cec9", "#dadeda", "#e6eae6", "#eef1ee", "#f4f6f4", "#fafbfa"] },
-      "desk": { "role": "neutral", "displayName": "Desk", "canonical": "#dfe3e1", "tonalRamp": ["#7f8683", "#9aa19e", "#b0b6b3", "#c4c9c7", "#dfe3e1", "#e8ebea", "#f0f2f1", "#f8f9f8"] },
-      "ink-dark": { "role": "neutral", "displayName": "Ink (dark)", "canonical": "#e6ebee", "tonalRamp": ["#0f1317", "#2a3238", "#4a545b", "#6c777e", "#8f9aa1", "#a3aeb5", "#c8d0d5", "#e6ebee"] },
-      "sheet-dark": { "role": "neutral", "displayName": "Model Space Sheet", "canonical": "#0f1317", "tonalRamp": ["#090b0d", "#0c0f12", "#0f1317", "#161b20", "#1e252b", "#2a323a", "#3a444d", "#4d5963"] },
-      "desk-dark": { "role": "neutral", "displayName": "Model Space Desk", "canonical": "#090b0d", "tonalRamp": ["#050607", "#090b0d", "#0e1114", "#14181c", "#1b2025", "#242b31", "#2f373e", "#3c464e"] }
+      "accent": { "role": "primary", "displayName": "Site Green", "canonical": "#0d6b4f", "tonalRamp": ["#04241a", "#073a2a", "#0a5840", "#0d6b4f", "#2f8c6d", "#6bb398", "#a9d5c4", "#dfeee7"] },
+      "accent-hover": { "role": "primary", "displayName": "Deep Site Green", "canonical": "#0a5840", "tonalRamp": ["#031c14", "#063022", "#08442f", "#0a5840", "#2c7a5f", "#64a68c", "#a3ccbc", "#dbebe4"] },
+      "accent-soft": { "role": "primary", "displayName": "Green Wash", "canonical": "#dfeee7", "tonalRamp": ["#0d6b4f", "#3f8a70", "#6faa94", "#99c4b2", "#bcd9cc", "#d2e6dc", "#dfeee7", "#f1f8f4"] },
+      "on-accent": { "role": "primary", "displayName": "On Green", "canonical": "#ffffff" },
+      "accent-dark": { "role": "primary", "displayName": "Mint (dark theme)", "canonical": "#45d19a", "tonalRamp": ["#0b1a13", "#123a2a", "#1d6b4c", "#2aa074", "#45d19a", "#6adcae", "#a3ead0", "#dcf7ec"] },
+      "accent-hover-dark": { "role": "primary", "displayName": "Bright Mint (dark theme)", "canonical": "#6adcae" },
+      "accent-soft-dark": { "role": "primary", "displayName": "Mint Wash (dark theme)", "canonical": "rgba(69, 209, 154, 0.14)" },
+      "on-accent-dark": { "role": "primary", "displayName": "On Mint (dark theme)", "canonical": "#0b1a13" },
+      "ground": { "role": "neutral", "displayName": "Cool Paper", "canonical": "#f4f5f2", "tonalRamp": ["#1d1f1c", "#3a3d38", "#5d6159", "#858a80", "#adb2a8", "#d3d6cf", "#eceeea", "#f4f5f2"] },
+      "surface": { "role": "neutral", "displayName": "White Surface", "canonical": "#ffffff" },
+      "bar": { "role": "neutral", "displayName": "Chrome Grey", "canonical": "#eceeea" },
+      "ink": { "role": "neutral", "displayName": "Graphite Ink", "canonical": "#14181d", "tonalRamp": ["#14181d", "#262c33", "#3a424b", "#4a525b", "#6b737c", "#939aa2", "#c0c5ca", "#e8ebee"] },
+      "ink-2": { "role": "neutral", "displayName": "Slate", "canonical": "#4a525b" },
+      "rule": { "role": "neutral", "displayName": "Hairline", "canonical": "rgba(20, 24, 29, 0.13)" },
+      "rule-strong": { "role": "neutral", "displayName": "Strong Hairline", "canonical": "rgba(20, 24, 29, 0.28)" },
+      "ground-dark": { "role": "neutral", "displayName": "Graphite Ground (dark theme)", "canonical": "#0f1214", "tonalRamp": ["#0f1214", "#171b1e", "#1d2226", "#2a3035", "#454c52", "#6c7479", "#a4adb0", "#e8ecea"] },
+      "surface-dark": { "role": "neutral", "displayName": "Graphite Surface (dark theme)", "canonical": "#171b1e" },
+      "bar-dark": { "role": "neutral", "displayName": "Graphite Chrome (dark theme)", "canonical": "#1d2226" },
+      "ink-dark": { "role": "neutral", "displayName": "Pale Ink (dark theme)", "canonical": "#e8ecea" },
+      "ink-2-dark": { "role": "neutral", "displayName": "Pale Slate (dark theme)", "canonical": "#a4adb0" },
+      "rule-dark": { "role": "neutral", "displayName": "Hairline (dark theme)", "canonical": "rgba(232, 236, 234, 0.12)" },
+      "rule-strong-dark": { "role": "neutral", "displayName": "Strong Hairline (dark theme)", "canonical": "rgba(232, 236, 234, 0.3)" }
     },
     "typographyMeta": {
-      "display": { "displayName": "Cover Name", "purpose": "The name on the cover sheet only." },
-      "headline": { "displayName": "Sheet Heading", "purpose": "Project names and table sheet headings." },
-      "title": { "displayName": "Title Block Name", "purpose": "Title block project name and rail name." },
-      "body": { "displayName": "Body", "purpose": "Summaries and intros at 60 to 62ch." },
-      "label": { "displayName": "Drawing Label", "purpose": "Title block captions, table heads, buttons, nav." },
-      "mono": { "displayName": "Stamped Number", "purpose": "Sheet numbers, revision numbers, codes only." }
+      "display": { "displayName": "Display", "purpose": "The owner's name in the intro band only." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles." },
+      "title-lg": { "displayName": "Title Large", "purpose": "The featured project's name." },
+      "title": { "displayName": "Title", "purpose": "Case row project names." },
+      "lead": { "displayName": "Lead", "purpose": "The one-sentence positioning line, max 34ch." },
+      "body": { "displayName": "Body", "purpose": "All prose; 52 to 66ch measures." },
+      "label": { "displayName": "Label", "purpose": "Minor headings in sentence case." },
+      "mono": { "displayName": "Mono", "purpose": "URLs, demo usernames and the demo password only." }
     },
-    "shadows": [],
+    "shadows": [
+      { "name": "lift", "value": "0 28px 56px -28px rgba(20, 24, 29, 0.32), 0 2px 8px rgba(20, 24, 29, 0.06)", "purpose": "The single lead browser frame (light theme)." },
+      { "name": "lift-dark", "value": "0 28px 56px -24px rgba(0, 0, 0, 0.7), 0 2px 8px rgba(0, 0, 0, 0.3)", "purpose": "The single lead browser frame (dark theme)." }
+    ],
     "motion": [
-      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Rail tick, arrow nudge, image zoom (280 to 700ms)." },
-      { "name": "state", "value": "200ms", "purpose": "Button, tab, row and outline colour transitions." },
-      { "name": "cloud-draw", "value": "1100ms var(--ease-out) 300ms", "purpose": "Revision cloud stroke draws once when a sheet enters view; static under reduced motion." }
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Expo-out curve for movement: button press, icon nudge, case lift, role crossfade." },
+      { "name": "role-crossfade", "value": "opacity 460ms, filter 460ms (blur 8px), transform 620ms (scale 1.02)", "purpose": "Switching the capture when a role tab changes." },
+      { "name": "case-lift", "value": "transform 320ms translateY(-4px)", "purpose": "Hover on a linked case row capture." },
+      { "name": "color-state", "value": "160 to 200ms ease", "purpose": "Colour, background and border changes on hover and selection." },
+      { "name": "theme-switch", "value": "240ms ease", "purpose": "Body background and text colour when the theme toggles." },
+      { "name": "reduced-motion", "value": "0ms", "purpose": "All transitions and smooth scrolling off under prefers-reduced-motion." }
     ],
     "breakpoints": [
-      { "name": "sm", "value": "640px" },
-      { "name": "md", "value": "768px" },
-      { "name": "lg", "value": "1024px" }
+      { "name": "mobile-max", "value": "639px" },
+      { "name": "md", "value": "900px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1100px" }
     ]
   },
   "components": [
@@ -39,89 +61,102 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "The single redline action per block (Contact).",
-      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Contact</a>",
-      "css": ".ds-btn{display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .85rem;text-decoration:none;color:var(--ink,#101418);background:transparent;border:1px solid var(--ink,#101418);cursor:pointer;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:1rem;line-height:1.1;transition:background-color 200ms,color 200ms}.ds-btn:hover{background:var(--ink,#101418);color:var(--sheet,#f4f6f4)}.ds-btn:focus-visible{outline:2px solid var(--redline,#b32914);outline-offset:2px}.ds-btn-primary{background:var(--redline,#b32914);border-color:var(--redline,#b32914);color:var(--on-red,#fff)}.ds-btn-primary:hover{background:var(--ink,#101418);border-color:var(--ink,#101418);color:var(--sheet,#f4f6f4)}"
+      "description": "Site-green action; one per view region (Contact me, Sign in as role).",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Sign in as engineer <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 11l6-6M6 5h5v5\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 2.9rem; padding: 0.65rem 1.15rem; border: 1px solid transparent; border-radius: 9px; font-family: \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif; font-size: 0.98rem; font-weight: 600; line-height: 1.2; text-decoration: none; cursor: pointer; transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn svg { transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn:hover svg { transform: translate(2px, -2px); } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 2px solid var(--accent, #0d6b4f); outline-offset: 3px; } .ds-btn-primary { background: var(--accent, #0d6b4f); color: var(--on-accent, #ffffff); } .ds-btn-primary:hover { background: var(--accent-hover, #0a5840); }"
     },
     {
-      "name": "Secondary Button",
+      "name": "Quiet Button",
       "kind": "button",
-      "refersTo": "button",
-      "description": "Outlined ink button for CV and GitHub.",
-      "html": "<a class=\"ds-btn\" href=\"#\">CV</a>",
-      "css": ".ds-btn{display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .85rem;text-decoration:none;color:var(--ink,#101418);background:transparent;border:1px solid var(--ink,#101418);cursor:pointer;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:1rem;line-height:1.1;transition:background-color 200ms,color 200ms}.ds-btn:hover{background:var(--ink,#101418);color:var(--sheet,#f4f6f4)}.ds-btn:focus-visible{outline:2px solid var(--redline,#b32914);outline-offset:2px}"
+      "refersTo": "button-quiet",
+      "description": "Hairline-bordered secondary action (Download CV, Live site, header CV in the small size).",
+      "html": "<a class=\"ds-btn-quiet\" href=\"#\">Download CV <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 2.5v7.5M4.75 6.75L8 10l3.25-3.25M3 13.25h10\"/></svg></a>",
+      "css": ".ds-btn-quiet { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.9rem; padding: 0.65rem 1.15rem; border: 1px solid var(--rule-strong, rgba(20, 24, 29, 0.28)); border-radius: 9px; background: transparent; color: var(--ink, #14181d); font-family: \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif; font-size: 0.98rem; font-weight: 600; text-decoration: none; transition: background-color 180ms ease, border-color 180ms ease; } .ds-btn-quiet:hover { background: color-mix(in srgb, var(--ink, #14181d) 6%, transparent); border-color: var(--ink-2, #4a525b); } .ds-btn-quiet:active { transform: translateY(1px); } .ds-btn-quiet:focus-visible { outline: 2px solid var(--accent, #0d6b4f); outline-offset: 3px; }"
     },
     {
-      "name": "Datum Rail Link",
-      "kind": "nav",
-      "refersTo": "sheet index",
-      "description": "Sheet index entry with mono number; current sheet carries a redline tick.",
-      "html": "<ul class=\"ds-rail\"><li><a class=\"ds-rail-link\" href=\"#\"><i class=\"ds-num\">00</i> Cover</a></li><li><a class=\"ds-rail-link\" aria-current=\"location\" href=\"#\"><i class=\"ds-num\">01</i> ContechDC</a></li></ul>",
-      "css": ".ds-rail{list-style:none;margin:0;padding:0;width:15rem;background:var(--desk,#dfe3e1)}.ds-rail-link{position:relative;display:flex;gap:.85rem;align-items:baseline;padding:.42rem 1.9rem .42rem 0;text-decoration:none;color:var(--ink-2,#3b464d);font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.05em;font-size:1.02rem}.ds-num{font-family:'Red Hat Mono',ui-monospace,monospace;font-style:normal;font-size:.78rem;letter-spacing:0}.ds-rail-link::after{content:'';position:absolute;right:0;top:50%;width:.5rem;height:1px;background:var(--ink,#101418);transition:width 280ms}.ds-rail-link:hover{color:var(--ink,#101418)}.ds-rail-link:hover::after{width:1rem}.ds-rail-link[aria-current=location]{color:var(--ink,#101418)}.ds-rail-link[aria-current=location] .ds-num{color:var(--redline,#b32914)}.ds-rail-link[aria-current=location]::after{width:1.5rem;height:2px;background:var(--redline,#b32914)}.ds-rail-link:focus-visible{outline:2px solid var(--redline,#b32914);outline-offset:2px}"
-    },
-    {
-      "name": "Title Block",
+      "name": "Text Link",
       "kind": "custom",
-      "refersTo": "sheet",
-      "description": "Ruled foot-of-sheet cells: project, scale, rev, status, sheet.",
-      "html": "<div class=\"ds-tb\"><div class=\"ds-tb-cell ds-tb-wide\"><span class=\"ds-tb-label\">Project</span><span class=\"ds-tb-title\">Portfolio</span></div><div class=\"ds-tb-cell\"><span class=\"ds-tb-label\">Status</span><span>Open to work</span></div><div class=\"ds-tb-cell\"><span class=\"ds-tb-label\">Sheet</span><span class=\"ds-num\">00/08</span></div></div>",
-      "css": ".ds-tb{display:grid;grid-template-columns:2fr 1fr 1fr;border:1px solid var(--ink,#101418);background:var(--sheet,#f4f6f4);color:var(--ink,#101418)}.ds-tb-cell{padding:.5rem .75rem .6rem;border-left:1px solid var(--ink,#101418)}.ds-tb-wide{border-left:0}.ds-tb-label{display:block;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:.75rem;color:var(--ink-2,#3b464d)}.ds-tb-title{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:1.55rem;line-height:1;letter-spacing:.02em}.ds-num{font-family:'Red Hat Mono',ui-monospace,monospace;font-style:normal;font-variant-numeric:tabular-nums}"
+      "refersTo": "text-link",
+      "description": "Underlined secondary link with a trailing icon; turns site green on hover.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">Source on GitHub <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5.5 4.5L2 8l3.5 3.5M10.5 4.5L14 8l-3.5 3.5\"/></svg></a>",
+      "css": ".ds-text-link { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--ink, #14181d); font-family: \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif; font-size: 0.95rem; font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; text-decoration-color: var(--rule-strong, rgba(20, 24, 29, 0.28)); transition: text-decoration-color 160ms ease, color 160ms ease; } .ds-text-link:hover { color: var(--accent, #0d6b4f); text-decoration-color: currentColor; } .ds-text-link:focus-visible { outline: 2px solid var(--accent, #0d6b4f); outline-offset: 3px; border-radius: 6px; }"
     },
     {
-      "name": "Revision Marker",
-      "kind": "custom",
-      "refersTo": "revision triangle",
-      "description": "Numbered redline triangle that tags a note and its cloud.",
-      "html": "<span class=\"ds-tri\"><svg viewBox=\"0 0 20 18\" aria-hidden=\"true\"><path d=\"M10 1.2L19 16.8H1z\"/></svg><b>1</b></span>",
-      "css": ".ds-tri{position:relative;display:inline-grid;place-items:center;width:1.45rem;height:1.3rem}.ds-tri svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.ds-tri path{fill:var(--sheet,#f4f6f4);stroke:var(--redline,#b32914);stroke-width:1.5;stroke-linejoin:round}.ds-tri b{position:relative;top:.12rem;font-family:'Red Hat Mono',ui-monospace,monospace;font-weight:500;font-size:.66rem;color:var(--redline,#b32914);line-height:1}"
-    },
-    {
-      "name": "View Tabs",
+      "name": "Role Tabs",
       "kind": "chip",
-      "refersTo": "view-tab",
-      "description": "Square lettered tabs that switch a sheet's view.",
-      "html": "<div class=\"ds-tabs\"><button class=\"ds-tab\" aria-selected=\"true\">A</button><button class=\"ds-tab\" aria-selected=\"false\">B</button></div>",
-      "css": ".ds-tabs{display:flex;gap:.35rem}.ds-tab{width:2.25rem;height:2.25rem;display:grid;place-items:center;background:transparent;color:var(--ink,#101418);border:1px solid var(--ink,#101418);cursor:pointer;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:1.1rem;transition:background-color 200ms,color 200ms}.ds-tab:hover{background:var(--hair,rgba(16,20,24,.22))}.ds-tab[aria-selected=true]{background:var(--ink,#101418);color:var(--sheet,#f4f6f4)}.ds-tab:focus-visible{outline:2px solid var(--redline,#b32914);outline-offset:2px}"
+      "refersTo": "role-tab",
+      "description": "Segmented tablist on a white track; the selected tab fills graphite.",
+      "html": "<div class=\"ds-role-tabs\" role=\"tablist\"><button class=\"ds-role-tab\" role=\"tab\" aria-selected=\"true\">Document controller</button><button class=\"ds-role-tab\" role=\"tab\" aria-selected=\"false\">Administrator</button><button class=\"ds-role-tab\" role=\"tab\" aria-selected=\"false\">Engineer</button></div>",
+      "css": ".ds-role-tabs { display: inline-flex; gap: 0.25rem; padding: 0.25rem; border: 1px solid var(--rule, rgba(20, 24, 29, 0.13)); border-radius: 11px; background: var(--surface, #ffffff); } .ds-role-tab { padding: 0.45rem 0.9rem; border: 0; border-radius: 8px; background: transparent; color: var(--ink-2, #4a525b); font-family: \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif; font-size: 0.92rem; font-weight: 600; cursor: pointer; transition: background-color 200ms ease, color 200ms ease; } .ds-role-tab:hover { color: var(--ink, #14181d); } .ds-role-tab[aria-selected=\"true\"] { background: var(--ink, #14181d); color: var(--ground, #f4f5f2); } .ds-role-tab:focus-visible { outline: 2px solid var(--accent, #0d6b4f); outline-offset: 3px; }"
     },
     {
-      "name": "Register Row",
+      "name": "Browser Frame",
       "kind": "card",
-      "refersTo": "register",
-      "description": "Ruled list row for older projects: name, code, links.",
-      "html": "<div class=\"ds-row\"><span class=\"ds-row-head\">Elharafesh</span><span class=\"ds-num\">09</span><a href=\"#\">Live</a></div>",
-      "css": ".ds-row{display:flex;gap:1rem;align-items:baseline;padding:.8rem .25rem;border-top:1px solid var(--hair,rgba(16,20,24,.22));border-bottom:1px solid var(--hair,rgba(16,20,24,.22));transition:background-color 200ms}.ds-row:hover{background:color-mix(in srgb,var(--redline,#b32914) 7%,transparent)}.ds-row-head{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.04em;font-size:1.2rem}.ds-num{font-family:'Red Hat Mono',ui-monospace,monospace;font-size:.8rem;color:var(--ink-2,#3b464d)}.ds-row a{font-weight:600;text-underline-offset:3px;color:inherit}.ds-row a:hover{color:var(--redline,#b32914)}"
+      "refersTo": "browser-frame",
+      "description": "Signature container: a quiet browser window around a real capture, with the true URL in mono. The lead variant carries the only shadow.",
+      "html": "<figure class=\"ds-frame ds-frame-lead\"><div class=\"ds-frame-bar\"><span class=\"ds-frame-url\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"7\" width=\"9\" height=\"6.5\" rx=\"1.5\"/><path d=\"M5.5 7V5.25a2.5 2.5 0 0 1 5 0V7\"/></svg><span class=\"ds-mono\">contechdc/dc/all</span></span></div><div class=\"ds-frame-view\"></div></figure>",
+      "css": ".ds-frame { margin: 0; overflow: hidden; border: 1px solid var(--rule-strong, rgba(20, 24, 29, 0.28)); border-radius: 11px; background: var(--surface, #ffffff); max-width: 480px; } .ds-frame-lead { box-shadow: 0 28px 56px -28px rgba(20, 24, 29, 0.32), 0 2px 8px rgba(20, 24, 29, 0.06); } .ds-frame-bar { display: flex; align-items: center; height: 2.25rem; padding-inline: 0.75rem; border-bottom: 1px solid var(--rule, rgba(20, 24, 29, 0.13)); background: var(--bar, #eceeea); } .ds-frame-url { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.15rem 0.7rem; border-radius: 6px; background: var(--surface, #ffffff); color: var(--ink-2, #4a525b); font-size: 0.8rem; white-space: nowrap; } .ds-mono { font-family: \"JetBrains Mono\", ui-monospace, \"Cascadia Mono\", monospace; font-size: 0.86em; } .ds-frame-view { aspect-ratio: 1440 / 900; background: var(--bar, #eceeea); }"
+    },
+    {
+      "name": "Demo Panel",
+      "kind": "card",
+      "refersTo": "demo-box",
+      "description": "The only boxed container: white surface, hairline border, 12px corners.",
+      "html": "<div class=\"ds-demo-box\"><h3 class=\"ds-demo-title\">Try the live demo</h3><p class=\"ds-demo-meta\">Account <span class=\"ds-mono\">dc.demo</span>. Every record is invented sample data.</p></div>",
+      "css": ".ds-demo-box { display: grid; gap: 0.85rem; padding: 1.1rem; border: 1px solid var(--rule, rgba(20, 24, 29, 0.13)); border-radius: 12px; background: var(--surface, #ffffff); font-family: \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif; max-width: 360px; } .ds-demo-title { margin: 0; font-size: 1.05rem; font-weight: 650; letter-spacing: -0.01em; color: var(--ink, #14181d); } .ds-demo-meta { margin: 0; color: var(--ink-2, #4a525b); font-size: 0.88rem; line-height: 1.5; } .ds-demo-meta .ds-mono { font-family: \"JetBrains Mono\", ui-monospace, monospace; font-size: 0.86em; color: var(--ink, #14181d); }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky translucent header: graphite initials tile, slate section links, theme icon button.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-wordmark\" href=\"#\"><span class=\"ds-wordmark-mark\">JR</span>Joseph Reda Rizk</a><nav class=\"ds-nav\"><a href=\"#\">Work</a><a href=\"#\">About</a><a href=\"#\">Contact</a></nav><button class=\"ds-icon-btn\" aria-label=\"Dark theme\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"8\" r=\"2.75\"/><path d=\"M8 1.5v1.75M8 12.75v1.75M1.5 8h1.75M12.75 8h1.75\"/></svg></button></header>",
+      "css": ".ds-header { display: flex; align-items: center; gap: 1.5rem; height: 4rem; padding-inline: 1.25rem; background: color-mix(in srgb, var(--ground, #f4f5f2) 86%, transparent); backdrop-filter: saturate(140%) blur(10px); border-bottom: 1px solid var(--rule, rgba(20, 24, 29, 0.13)); font-family: \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif; color: var(--ink, #14181d); } .ds-wordmark { display: inline-flex; align-items: center; gap: 0.65rem; font-weight: 650; letter-spacing: -0.01em; text-decoration: none; color: inherit; } .ds-wordmark-mark { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 7px; background: var(--ink, #14181d); color: var(--ground, #f4f5f2); font-size: 0.78rem; font-weight: 750; } .ds-nav { display: flex; gap: 0.25rem; margin-left: auto; } .ds-nav a { padding: 0.4rem 0.7rem; border-radius: 7px; color: var(--ink-2, #4a525b); font-size: 0.95rem; font-weight: 500; text-decoration: none; transition: color 160ms ease, background-color 160ms ease; } .ds-nav a:hover { color: var(--ink, #14181d); background: color-mix(in srgb, var(--ink, #14181d) 6%, transparent); } .ds-icon-btn { display: grid; place-items: center; width: 2.35rem; height: 2.35rem; border: 1px solid var(--rule-strong, rgba(20, 24, 29, 0.28)); border-radius: 9px; background: transparent; color: var(--ink, #14181d); cursor: pointer; transition: background-color 160ms ease; } .ds-icon-btn:hover { background: color-mix(in srgb, var(--ink, #14181d) 6%, transparent); } .ds-nav a:focus-visible, .ds-icon-btn:focus-visible { outline: 2px solid var(--accent, #0d6b4f); outline-offset: 3px; }"
+    },
+    {
+      "name": "Build List",
+      "kind": "custom",
+      "refersTo": "built-list",
+      "description": "Hairline-ruled rows with a small square site-green bullet.",
+      "html": "<ul class=\"ds-built-list\"><li>Role-based workflows for engineers and document control</li><li>Word cover sheets and checklists generated from templates</li></ul>",
+      "css": ".ds-built-list { margin: 0; padding: 0; list-style: none; font-family: \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif; color: var(--ink, #14181d); max-width: 420px; } .ds-built-list li { position: relative; padding: 0.35rem 0 0.35rem 1.2rem; border-top: 1px solid var(--rule, rgba(20, 24, 29, 0.13)); font-size: 0.97rem; line-height: 1.45; } .ds-built-list li::before { content: \"\"; position: absolute; left: 0.1rem; top: 0.95rem; width: 0.45rem; height: 0.45rem; border-radius: 2px; background: var(--accent, #0d6b4f); }"
     }
   ],
   "narrative": {
-    "northStar": "The Numbered Drawing Set",
-    "overview": "The portfolio is a set of plotted construction sheets. Light mode is ink on cool bond paper under office light; dark mode is graphite on model space on a screen. Every project is its own sheet inside a 1px frame, with a ruled title block at the foot (project, scale = stack, rev, status, sheet number). One datum rail on the left carries the sheet index. The interface recedes so the project views lead.\n\nThe system is linework, not surface. Lines are 1px ink or a 22% ink hairline. There are no radii, no shadows, no fills except paper, desk and a single redline accent. Lettering is Barlow Condensed uppercase, like drawing annotation; text is Barlow; a mono appears only for sheet numbers, dates and codes.",
+    "northStar": "The Working Index",
+    "overview": "A calm, professional case-study index printed on cool paper in graphite ink, where the work is shown inside real browser windows and the lead project can be opened and used. The interface recedes: one neutral sans family, hairline rules, gentle 9 to 12px corners, and a single committed site-green accent reserved for the actions that matter. Nothing is costumed; the screenshots carry the colour and texture of each project, and the page around them stays quiet.\n\nDensity is comfortable and editorial rather than dashboard-tight. Names and headings are set large and tight; prose stays at a readable 1.0625rem on 1.6 leading with measures capped near 34 to 66 characters. Depth is almost entirely flat: rules and tonal steps (ground, surface, chrome bar) separate things, and exactly one browser frame per page is lifted off the paper.\n\nEvery value exists as a light and dark pair. Light is cool paper and graphite with deep site green; dark is a graphite ground with a mint accent. The world replaced an earlier construction drawing-set costume (condensed type, redline accent, square corners); none of that vocabulary carries forward.",
     "keyCharacteristics": [
-      "Sheets with an outer 1.5px frame and an inner 1px frame; the wide-screen sheet carries grid reference letters and numbers in its margin zone.",
-      "Redline is the only accent: active sheet tick, primary action, revision clouds and triangles, hover and link emphasis.",
-      "Square corners everywhere; hierarchy comes from rules, caps and size, not depth.",
-      "Light and dark are both first-class, swapped by the `.dark` class."
+      "Cool paper ground, white surfaces, graphite ink, one site-green accent.",
+      "Schibsted Grotesk for all text; JetBrains Mono only for literal machine strings.",
+      "Real captures inside quiet browser frames with the true URL in the chrome bar.",
+      "Flat by default; one lifted lead frame.",
+      "Hairline rules as the main structural device.",
+      "Paired light and dark themes from the same token names."
     ],
     "rules": [
-      { "name": "The One Redline Rule", "body": "Redline marks revisions and the current location, and the one primary action per block. It is never decorative fill or a second brand colour.", "section": "colors" },
-      { "name": "The Paper-Only Rule", "body": "Surfaces are Sheet or Desk. Tints appear only as redline at 7 to 9% for row and note hover.", "section": "colors" },
-      { "name": "The Drawing Lettering Rule", "body": "Uppercase condensed is for labels, headings, buttons and navigation. Running text is Barlow in sentence case.", "section": "typography" },
-      { "name": "The Stamped Number Rule", "body": "Mono only for numbers and codes, never for prose.", "section": "typography" },
-      { "name": "The Flat Sheet Rule", "body": "Nothing floats. A new surface gets a rule or a frame, not a shadow.", "section": "elevation" }
+      { "name": "The One Green Rule", "body": "Site green is the only chromatic colour the interface uses, and it marks action or state: the primary button, hover, focus, selection. There is no second accent, and green never fills a section.", "section": "colors" },
+      { "name": "The Paired Theme Rule", "body": "Every colour is defined once for light and once for dark under the same token name; components read the token, never a theme-specific literal.", "section": "colors" },
+      { "name": "The Literal Mono Rule", "body": "JetBrains Mono is for strings a visitor might type or a browser would show: URLs, usernames, passwords. Never for labels, dates, headings or decoration.", "section": "typography" },
+      { "name": "The Tight Large Rule", "body": "Tracking tightens as size grows (-0.035em at display, -0.03em at headline, -0.02em at title); body and labels stay near zero.", "section": "typography" },
+      { "name": "The One Lifted Frame Rule", "body": "One browser frame per page carries the lift: the lead project. Every other surface sits flat on the paper.", "section": "elevation" }
     ],
     "dos": [
-      "Do use 1px ink rules and the 22% hairline to separate everything; keep corners square.",
-      "Do reserve redline for revisions, the current location, and the primary action.",
-      "Do set labels, headings, buttons and nav in Barlow Condensed uppercase; set prose in Barlow.",
-      "Do keep every value in both themes: define new colours as paired light and dark variables.",
-      "Do give interactive elements a visible 2px redline focus ring.",
-      "Do keep motion short (200 to 280ms state changes) and degrade to static under reduced motion."
+      "Do show work as real captures inside the browser frame, with the actual URL in the chrome bar.",
+      "Do keep the lift on one frame only: the lead project.",
+      "Do separate sections and rows with 1px hairlines that stop at the gutters.",
+      "Do define every colour as a light and dark pair and read it through the token.",
+      "Do reserve site green for actions, hover, focus, selection and small markers.",
+      "Do keep case rows in one consistent orientation, capture left and copy right.",
+      "Do honour reduced motion: transitions drop to zero and smooth scrolling turns off."
     ],
     "donts": [
-      "Don't add shadows, radii or gradient fills.",
-      "Don't introduce a second accent hue.",
-      "Don't use the mono for prose or for headings.",
-      "Don't fall back to a hero plus card grid or skills icon tiles; new content is a sheet or a row in a register.",
-      "Don't hardcode colours; use the sheet variables so dark mode follows."
+      "Don't add shadows to cards, buttons, case frames or the header.",
+      "Don't introduce a second accent colour or fill sections with green.",
+      "Don't use JetBrains Mono for anything other than URLs, usernames and passwords.",
+      "Don't number case rows or sections; the order carries no information.",
+      "Don't put small uppercase labels above headings.",
+      "Don't bring back the drawing-set vocabulary: condensed display type, redline accent, square corners, sheet numbers.",
+      "Don't use corners outside the 6 to 12px nested ramp, except the fully round status pill."
     ]
   }
 }

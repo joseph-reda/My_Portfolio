@@ -2,10 +2,31 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "functions": {
+    "api/contechdc.js": {
+      "includeFiles": "contechdc-demo/**",
+      "maxDuration": 30
+    }
+  },
   "redirects": [
     { "source": "/portfolio", "destination": "/", "permanent": true },
     { "source": "/portfolio/", "destination": "/", "permanent": true },
-    { "source": "/projects", "destination": "/#register", "permanent": false },
-    { "source": "/contact", "destination": "/#contact", "permanent": false }
+    { "source": "/projects", "destination": "/#work", "permanent": false },
+    { "source": "/contact", "destination": "/#contact", "permanent": false },
+    { "source": "/contechdc", "destination": "/contechdc/login", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/contechdc/api/:path*", "destination": "/api/contechdc?__p=:path*" },
+    { "source": "/contechdc/:path*", "destination": "/contechdc/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/contechdc/:path*",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    },
+    {
+      "source": "/contechdc/index.html",
+      "headers": [{ "key": "Cache-Control", "value": "no-store" }]
+    }
   ]
 }
