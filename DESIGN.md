@@ -190,7 +190,7 @@ A restrained cool-neutral palette with one saturated, committed accent; colour c
 ### Hierarchy
 - **Display** (720, clamp 2.75 to 5.4rem, 0.95, -0.035em, balanced): the owner's name in the intro band only.
 - **Headline** (700, clamp 2 to 3rem, 1.05, -0.03em): section titles (More work, About, the contact question).
-- **Title Large** (700, clamp 2 to 2.6rem, 1.1, -0.02em): the featured project's name.
+- **Title Large** (700, clamp 2 to 2.6rem, 1.1, -0.02em): the names of the two leading projects.
 - **Title** (700, clamp 1.5 to 1.9rem, 1.1, -0.02em): case row project names.
 - **Lead** (400, clamp 1.15 to 1.3rem, 1.45, max 34ch): the one-sentence positioning line.
 - **Body** (400, 1.0625rem, 1.6): all prose; about text capped at 66ch, contact text at 52ch.
@@ -206,7 +206,7 @@ A restrained cool-neutral palette with one saturated, committed accent; colour c
 
 A single centred column (max 1240px) with a fluid gutter (clamp 1.25 to 2.5rem). Composition uses asymmetric two-column grids on 12ths, collapsing to one column below the breakpoint:
 - Intro band: 7/5 split from 1024px, bottom-aligned (name left, positioning line and actions right).
-- Featured stage: 8/4 split from 1024px, frame left spanning both rows, project name and demo panel right. Below 1024px the name and summary come before the tabs and the frame.
+- Lead and featured stages (Elharafesh, then ContechDC): 8/4 split from 1024px, frame left spanning both rows, project name and demo panel right. Below 1024px the name and summary come before the tabs and the frame.
 - Case rows: 7/5 split from 900px, capture left, copy right, vertically centred; every row keeps the same orientation.
 - About: 4/8 split from 900px (portrait, then text and skills). Skills run 2 columns, 4 from 1100px.
 - Contact: 7/5 split from 900px, bottom-aligned.

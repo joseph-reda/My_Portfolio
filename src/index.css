@@ -342,7 +342,8 @@ a {
     row-gap: 0;
     align-items: start;
   }
-  .featured-rest .demo-box { margin-top: 1.4rem; }
+  .featured-rest .demo-box,
+  .featured-rest .lead-links { margin-top: 1.4rem; }
 }
 .tab-short { display: none; }
 /* Label on its own line, the two other roles stacked under it. */

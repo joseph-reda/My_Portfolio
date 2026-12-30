@@ -16,6 +16,8 @@ Build decisions after the finish review (2026-12-03):
 - Case rows are not numbered (the craft floor refuses section numbers that carry no information) and keep one consistent layout, capture left, copy right.
 - Below 1024px the ContechDC name and summary come before the role tabs and the frame.
 
+Owner request (2026-12-30), which overrides the five-project scope and the ContechDC-first order below: exactly four projects, in order, Elharafesh Bookstore, ContechDC, DermaScan, Code News. Elharafesh takes the lead stage and the lifted frame; ContechDC follows with its role tabs and demo.
+
 Unresolved: Arabic/RTL version; CV stays on the Drive link; the "Open to work" status pill is carried over from the previous build and awaits the owner's confirmation.
 
 ## Direction contract

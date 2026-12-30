@@ -1,4 +1,4 @@
 {
-  "prompt": "Screenshot of the author's live site https://elharafesh.vercel.app/category, captured headless at 1440x900 on 2026-12-03.",
-  "createdAt": "2026-12-03T05:48:42.227Z"
+  "prompt": "Capture of the author's redesigned storefront, built from joseph-reda/joseph-reda-Elharafesh at 6b1d2d1 and captured headless at 1440x900 on 2026-12-30. The live database was not reachable, so fetchBooks returned four real books whose covers were cropped from the 2026-12-03 capture of the live site, and the available-books count was hidden.",
+  "createdAt": "2026-12-30T20:30:00.000Z"
 }

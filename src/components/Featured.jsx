@@ -3,7 +3,7 @@ import { BrowserFrame } from "./BrowserFrame.jsx";
 import { ArrowUpRight, Code } from "./icons.jsx";
 import { featured } from "../data/projects.js";
 
-// ContechDC leads the page: the frame shows the selected role, and the primary
+// ContechDC comes second: the frame shows the selected role, and the primary
 // action signs straight into the public demo as that role.
 export function Featured() {
   const [active, setActive] = useState(0);
@@ -48,7 +48,7 @@ export function Featured() {
           ))}
         </div>
         <div id="role-panel" role="tabpanel" aria-labelledby={`role-tab-${role.key}`}>
-          <BrowserFrame url={`contechdc${role.path.replace("/contechdc", "")}`} className="frame-lead">
+          <BrowserFrame url={`contechdc${role.path.replace("/contechdc", "")}`}>
             {featured.roles.map((entry, index) => (
               <img
                 key={entry.key}
@@ -58,8 +58,8 @@ export function Featured() {
                 className={`role-shot${index === active ? " is-active" : ""}`}
                 width="1440"
                 height="900"
-                loading={index === 0 ? "eager" : "lazy"}
-                fetchPriority={index === 0 ? "high" : undefined}
+                loading="lazy"
+                decoding="async"
               />
             ))}
           </BrowserFrame>

@@ -26,7 +26,7 @@ Static site deployed on Vercel from the GitHub repository `joseph-reda/My_Portfo
 
 - Stack decision (confirmed): React + Vite + Tailwind, replacing Create React App; keep Vercel deploy.
 - Content to keep: name, title, about text, skills list, contact links, CV link.
-- Projects shown (owner decision, 2026-12-03): exactly five, ContechDC, Elharafesh Bookstore, Movie App, DermaScan, Sales Dashboard. Older projects and the Employee apps are not shown.
+- Projects shown (owner decision, 2026-12-30): exactly four, in this order: Elharafesh Bookstore, ContechDC, DermaScan (graduation project), Code News. Movie App, Sales Dashboard and older projects are not shown.
 - ContechDC has a public demo at /contechdc/ on the portfolio's own Vercel project, with three role accounts on invented sample data (see contechdc-demo/README.md).
 - Content is English-first (existing site); Arabic is Joseph's native language. Language scope of the new site is an open decision.
 - Contact facts already public in the old site: email redaj1826@gmail.com, WhatsApp/phone +20 128 766 6728, LinkedIn linkedin.com/in/joseph-reda, GitHub github.com/joseph-reda, CV on Google Drive.
