@@ -12,6 +12,6 @@ export const profile = {
   whatsapp: "https://wa.me/201287666728",
   github: "https://github.com/joseph-reda",
   linkedin: "https://www.linkedin.com/in/joseph-reda",
-  cv: "https://drive.google.com/file/d/1l9FhQVXo-nzJHNCOXo0kgMjZnQ62O14V/view?usp=drive_link",
+  cv: "/Joseph-Reda-Rizk-CV.pdf",
   availability: "Open to work",
 };
