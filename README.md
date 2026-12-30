@@ -23,7 +23,7 @@ npm run preview  # serve dist/
 | Path | What it holds |
 | --- | --- |
 | `src/data/projects.js` | The lead project (Elharafesh), the featured one (ContechDC and its demo roles), the other projects, and the skills list. |
-| `src/data/profile.js` | Name, about text, contact links, CV link. |
+| `src/data/profile.js` | Name, about text, contact links, CV link (the file is `public/Joseph-Reda-Rizk-CV.pdf`). |
 | `src/components/` | Header, lead project, featured project, case rows, browser frame, about, contact. |
 | `src/assets/projects/` | Screenshots (webp, 1440 x 900), each with a `.json` note on where it came from. |
 | `api/contechdc.js` | Serverless function that runs the ContechDC backend for the public demo. |

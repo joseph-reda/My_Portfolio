@@ -32,7 +32,7 @@ export function Contact() {
           <dt>CV</dt>
           <dd>
             <a href={profile.cv} target="_blank" rel="noopener noreferrer">
-              Open on Google Drive <Download />
+              Open the PDF <Download />
             </a>
           </dd>
         </div>
