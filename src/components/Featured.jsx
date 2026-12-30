@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { BrowserFrame } from "./BrowserFrame.jsx";
-import { ArrowUpRight, Code } from "./icons.jsx";
+import { ArrowUpRight } from "./icons.jsx";
 import { featured } from "../data/projects.js";
 
 // ContechDC comes second: the frame shows the selected role, and the primary
@@ -91,9 +91,6 @@ export function Featured() {
               </a>
             ))}
           </p>
-          <a href={featured.repo} target="_blank" rel="noopener noreferrer" className="text-link">
-            Source on GitHub <Code />
-          </a>
         </div>
         <h3 className="minor-heading">What I built</h3>
         <ul className="built-list">

@@ -39,7 +39,6 @@ export const featured = {
     "Word and Excel export written from templates, with no office library",
   ],
   stack: ["React 19", "Vite", "Tailwind CSS 4", "Node.js", "SQLite"],
-  repo: "https://github.com/joseph-reda/ContechDC",
   demo: DEMO,
   password: "Demo@2026",
   roles: [
