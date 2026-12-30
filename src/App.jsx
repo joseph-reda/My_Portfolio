@@ -1,4 +1,5 @@
 import { Header } from "./components/Header.jsx";
+import { Lead } from "./components/Lead.jsx";
 import { Featured } from "./components/Featured.jsx";
 import { CaseRow } from "./components/CaseRow.jsx";
 import { About } from "./components/About.jsx";
@@ -35,9 +36,11 @@ export default function App() {
           </div>
         </section>
 
+        <div id="work">
+        <Lead />
         <Featured />
 
-        <section id="work" className="section wrap" aria-labelledby="work-title">
+        <section id="more-work" className="section wrap" aria-labelledby="work-title">
           <h2 id="work-title" className="section-title">More work</h2>
           <div className="cases">
             {projects.map((project) => (
@@ -45,6 +48,7 @@ export default function App() {
             ))}
           </div>
         </section>
+        </div>
 
         <About />
         <Contact />

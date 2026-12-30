@@ -1,6 +1,6 @@
 # Joseph Reda Rizk — Portfolio
 
-Personal portfolio of a front-end developer. Five projects, each shown in a real capture with live and source links. The lead project, ContechDC, can be tried in the browser in any of its three roles.
+Personal portfolio of a front-end developer. Four projects, in order: Elharafesh Bookstore, ContechDC, DermaScan and Code News. ContechDC can be tried in the browser in any of its three roles.
 
 **Live:** https://my-portfolio-lyart-six-41.vercel.app
 **ContechDC demo:** https://my-portfolio-lyart-six-41.vercel.app/contechdc/ (accounts `admin.demo`, `dc.demo`, `engineer.demo`, password `Demo@2026`; invented sample data)
@@ -22,9 +22,9 @@ npm run preview  # serve dist/
 
 | Path | What it holds |
 | --- | --- |
-| `src/data/projects.js` | The featured project (ContechDC and its demo roles), the other projects, and the skills list. |
+| `src/data/projects.js` | The lead project (Elharafesh), the featured one (ContechDC and its demo roles), the other projects, and the skills list. |
 | `src/data/profile.js` | Name, about text, contact links, CV link. |
-| `src/components/` | Header, featured project, case rows, browser frame, about, contact. |
+| `src/components/` | Header, lead project, featured project, case rows, browser frame, about, contact. |
 | `src/assets/projects/` | Screenshots (webp, 1440 x 900), each with a `.json` note on where it came from. |
 | `api/contechdc.js` | Serverless function that runs the ContechDC backend for the public demo. |
 | `contechdc-demo/` | Vendored ContechDC backend, Word templates and the seeded demo database. See its README. |
@@ -33,4 +33,4 @@ npm run preview  # serve dist/
 
 ## Add a project
 
-Append an object to `projects` in `src/data/projects.js` with `slug`, `title`, `year`, `summary`, `built`, `stack`, `live`, `repo`, `url` (shown in the frame's address bar), `src` and `alt`.
+Append an object to `projects` in `src/data/projects.js` with `slug`, `title`, `year`, `summary`, `built`, `stack`, `live`, `repo` (optional), `url` (shown in the frame's address bar), `src` and `alt`.

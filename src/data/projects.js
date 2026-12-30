@@ -2,13 +2,31 @@ import contechDc from "../assets/projects/contechdc-dc.webp";
 import contechAdmin from "../assets/projects/contechdc-admin.webp";
 import contechEngineer from "../assets/projects/contechdc-engineer.webp";
 import elharafesh from "../assets/projects/elharafesh.webp";
-import movieApp from "../assets/projects/movie-app.webp";
 import dermascan from "../assets/projects/dermascan.webp";
-import dashboard from "../assets/projects/dashboard.webp";
+import codeNews from "../assets/projects/code-news.webp";
 
 const DEMO = "/contechdc/login";
 
-// The lead project. Its public demo runs on invented sample data and offers
+// The page shows four projects, in the owner's order: lead, featured, then projects.
+export const lead = {
+  slug: "elharafesh",
+  title: "Elharafesh Bookstore",
+  summary:
+    "An Arabic online shop for used and rare books, with one copy of each. Visitors search and browse the shelves, build a reservation list and send it to the shop on WhatsApp, already written out with titles and total.",
+  built: [
+    "Right-to-left storefront with its own Arabic type and colour identity",
+    "Arabic search that ignores hamza, taa marbuta and diacritics",
+    "Admin area for adding books, uploading covers and marking them sold",
+  ],
+  stack: ["React 19", "Tailwind CSS", "TanStack Query", "Firebase", "Cloudinary"],
+  live: "https://elharafesh.vercel.app/",
+  repo: "https://github.com/joseph-reda/joseph-reda-Elharafesh",
+  url: "elharafesh.vercel.app",
+  src: elharafesh,
+  alt: "Elharafesh bookstore home page in Arabic: the shop name in calligraphic type beside three book covers, then three steps for reserving a book.",
+};
+
+// The second project. Its public demo runs on invented sample data and offers
 // one account per role; `?as=` signs straight in as that account.
 export const featured = {
   slug: "contechdc",
@@ -58,35 +76,8 @@ export const featured = {
   ],
 };
 
+// `repo` is optional: leave it out while the repository is private.
 export const projects = [
-  {
-    slug: "elharafesh",
-    title: "Elharafesh Bookstore",
-    year: "2026",
-    summary:
-      "An Arabic online shop for used and vintage books. Visitors search by title or author, filter by category and build a cart; the whole interface reads right to left.",
-    built: ["Right-to-left layout and Arabic typography", "Search, category filters and a cart kept in Context"],
-    stack: ["React", "Tailwind CSS", "React Router", "Context API"],
-    live: "https://elharafesh.vercel.app/",
-    repo: "https://github.com/joseph-reda/joseph-reda-Elharafesh",
-    url: "elharafesh.vercel.app/category",
-    src: elharafesh,
-    alt: "Elharafesh bookstore in Arabic: search bar, category filters and a grid of book covers.",
-  },
-  {
-    slug: "movie-app",
-    title: "Movie App",
-    year: "2024",
-    summary:
-      "Search any film through the OMDb API, then keep two lists, a watch list and films already watched. The lists survive a reload.",
-    built: ["Live search against the OMDb API with Axios", "Lists in a reducer and Context, saved to localStorage"],
-    stack: ["React", "Axios", "React Router", "Bootstrap"],
-    live: "https://movie-app-ivory-zeta.vercel.app/",
-    repo: "https://github.com/joseph-reda/movie-app",
-    url: "movie-app-ivory-zeta.vercel.app/add",
-    src: movieApp,
-    alt: "Movie App search for Inception: results with posters, years, and Add to Watch list and Add to Watched buttons.",
-  },
   {
     slug: "dermascan",
     title: "DermaScan",
@@ -102,18 +93,17 @@ export const projects = [
     alt: "DermaScan home page: welcome banner with Learn More and Login / Register, and a three-step How It Works section.",
   },
   {
-    slug: "dashboard",
-    title: "Sales Dashboard",
-    year: "2025",
+    slug: "code-news",
+    title: "Code News",
+    year: "2026",
     summary:
-      "An analytics dashboard with a collapsible sidebar, summary figures, and line, pie and bar charts that animate in. The figures are sample data.",
-    built: ["Charts built with Recharts", "Animated panels and sidebar with Framer Motion"],
-    stack: ["React", "Recharts", "Framer Motion", "Tailwind CSS"],
-    live: "https://dashboard-mu-tawny-29.vercel.app/",
-    repo: "https://github.com/joseph-reda/Dashboard",
-    url: "dashboard-mu-tawny-29.vercel.app",
-    src: dashboard,
-    alt: "Dark sales dashboard: four summary figures, a sales line chart, a category pie chart and a bar chart.",
+      "A mobile news reader that puts AI news first and programming news second. It gathers the feeds of AI companies and tech sites into one Arabic interface, installs like an app and still opens offline.",
+    built: ["Serverless function that collects and caches the RSS feeds", "Search, source filters, saved stories and a 14-day activity chart"],
+    stack: ["React 19", "Redux Toolkit", "Tailwind CSS 4", "Radix UI", "Vercel Functions"],
+    live: "https://code-news-weld.vercel.app/",
+    url: "code-news-weld.vercel.app",
+    src: codeNews,
+    alt: "Code News in Arabic: tabs for AI and programming news, a search field, source filters and a chart of stories per day.",
   },
 ];
 

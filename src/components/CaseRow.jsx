@@ -30,9 +30,11 @@ export function CaseRow({ project }) {
           <a href={project.live} target="_blank" rel="noopener noreferrer" className="btn btn-quiet btn-sm">
             Live site <ArrowUpRight />
           </a>
-          <a href={project.repo} target="_blank" rel="noopener noreferrer" className="text-link">
-            Source <Code />
-          </a>
+          {project.repo && (
+            <a href={project.repo} target="_blank" rel="noopener noreferrer" className="text-link">
+              Source <Code />
+            </a>
+          )}
         </div>
       </div>
     </article>
